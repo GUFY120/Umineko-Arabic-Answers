@@ -1,0 +1,1008 @@
+{
+  "reference": "Question arcs: source dialogue, character profiles, glossary headings, speaker aliases. When source is internally inconsistent, prefer a stable official profile/title; where profile and speaker differ, prefer wording supported by dialogue and record the choice. Localize only Answer arc text; retain original Questions arc dialogue.",
+  "rules": [
+    {
+      "canonical": "ساحرة الحتمية",
+      "variants": [
+        "ساحرة اليقين",
+        "ساحرة الحتميّة"
+      ],
+      "evidence": "Q3 d18131; Q4 characters 2_lam_1"
+    },
+    {
+      "canonical": "بيت الضيافة",
+      "variants": [
+        "دار الضيافة",
+        "منزل الضيافة",
+        "دار الضيوف",
+        "بيت الضيوف",
+        "منزل الضيوف"
+      ],
+      "evidence": "Q1 d855; Q2 d8812; dominant Q dialogue"
+    },
+    {
+      "canonical": "النسر أحادي الجناح",
+      "variants": [
+        "النسر ذو الجناح الواحد",
+        "النسر ذا الجناح الواحد",
+        "النسر ذي الجناح الواحد",
+        "النسر وحيد الجناح",
+        "النسر ذي الجناح الوحيد",
+        "النسر ذو جناح واحد"
+      ],
+      "evidence": "Q1 d1866,d3040"
+    },
+    {
+      "canonical": "نسر أحادي الجناح",
+      "variants": [
+        "نسر ذو الجناح الواحد",
+        "نسر ذا الجناح الواحد",
+        "نسر ذي الجناح الواحد",
+        "نسر وحيد الجناح"
+      ],
+      "evidence": "Q1 d1866,d3040"
+    },
+    {
+      "canonical": "قولد سميث",
+      "variants": [
+        "صائغ الذهب",
+        "غولدسميث",
+        "غولد سميث",
+        "غولد سميث",
+        "جولد سميث",
+        "قولدسميث"
+      ],
+      "evidence": "Q4 d26121,d26157; chars_4_2_kin_1"
+    },
+    {
+      "canonical": "رونوي قينجي",
+      "variants": [
+        "رونوئي قينجي",
+        "رونوءي قينجي",
+        "رونويه قينجي",
+        "رونويي قينجي",
+        "رونو إي قينجي"
+      ],
+      "evidence": "Q4 chars_4_gen_1, name_gen"
+    },
+    {
+      "canonical": "رونوي",
+      "variants": [
+        "رونوئي",
+        "رونوءي",
+        "رونويه"
+      ],
+      "evidence": "Q4 chars_4_gen_1"
+    },
+    {
+      "canonical": "أوكونوقي",
+      "variants": [
+        "أوكونوغي",
+        "أوكونوجي",
+        "أوكونوكي"
+      ],
+      "evidence": "Q4 chars_4_3_oko_1, name_oko"
+    },
+    {
+      "canonical": "بيلفيقور",
+      "variants": [
+        "بيلفيغور",
+        "بيلفيجور",
+        "بلفيغور",
+        "بيلفغور",
+        "بيلفيقور"
+      ],
+      "evidence": "Q2–4 profiles rg4"
+    },
+    {
+      "canonical": "بيلزيبوب",
+      "variants": [
+        "بعلزبوب",
+        "بيلزبوب",
+        "بعل زبوب",
+        "بيلزيبُوب"
+      ],
+      "evidence": "Q dialogue and name_rg6; Q profiles alternatively بيلزبوب"
+    },
+    {
+      "canonical": "آسموديوس",
+      "variants": [
+        "أسموديوس",
+        "اسموديوس",
+        "ازموديوس",
+        "أزموديوس"
+      ],
+      "evidence": "Q name_rg7 and dialogue; profile variants"
+    },
+    {
+      "canonical": "ليفياثان",
+      "variants": [
+        "ليفايثان",
+        "ليفاثان"
+      ],
+      "evidence": "Q2–4 profiles rg2"
+    },
+    {
+      "canonical": "ساتان",
+      "variants": [
+        "ساتن"
+      ],
+      "evidence": "Q2–4 profiles rg3"
+    },
+    {
+      "canonical": "الماعز",
+      "variants": [
+        "المعز",
+        "المواعز"
+      ],
+      "evidence": "Q4 chars_4_2_goa_1; majority Q dialogue"
+    },
+    {
+      "canonical": "ماعز",
+      "variants": [
+        "معز"
+      ],
+      "evidence": "Q4 chars_4_2_goa_1; majority Q dialogue"
+    },
+    {
+      "canonical": "أخوات المطهر السبعة",
+      "variants": [
+        "أخوات المطهر السبع"
+      ],
+      "evidence": "Q2–4 profiles rg1–7"
+    },
+    {
+      "canonical": "أخوات شياستر",
+      "variants": [
+        "أخوات الشياستر",
+        "أخوات تشياستر",
+        "أخوات شيستر"
+      ],
+      "evidence": "Q3 r_tips_3_4; title (Q dialogue also أخوات الشياستر)"
+    },
+    {
+      "canonical": "أختا شياستر",
+      "variants": [
+        "أختا الشياستر",
+        "أختا تشياستر",
+        "أختا شيستر"
+      ],
+      "evidence": "Q3 r_tips_3_4"
+    },
+    {
+      "canonical": "أختي شياستر",
+      "variants": [
+        "أختي الشياستر",
+        "أختي تشياستر",
+        "أختي شيستر"
+      ],
+      "evidence": "Q3 r_tips_3_4"
+    },
+    {
+      "canonical": "أوتاد المطهر السبعة",
+      "variants": [
+        "أوتاد المطهر السبع",
+        "مسامير المطهر السبعة",
+        "مسامير المطهر السبع",
+        "رهانات المطهر السبعة"
+      ],
+      "evidence": "Q1 r_tips_1_7; Q2–4 profiles"
+    },
+    {
+      "canonical": "أوتاد المطهر",
+      "variants": [
+        "مسامير المطهر",
+        "رهانات المطهر"
+      ],
+      "evidence": "Q1 r_tips_1_7"
+    },
+    {
+      "canonical": "دبوس الفراشة الذهبية",
+      "variants": [
+        "مشبك الفراشة الذهبية",
+        "مشبك الفراشة الذهبي",
+        "دبوس الفراشة الذهبي",
+        "مشبك شعر الفراشة الذهبية"
+      ],
+      "evidence": "Q2 r_tips_2_7"
+    },
+    {
+      "canonical": "دبوس الفراشة",
+      "variants": [
+        "مشبك الفراشة"
+      ],
+      "evidence": "Q2 d8609"
+    },
+    {
+      "canonical": "المفتاح الرئيس",
+      "variants": [
+        "المفتاح الرئيسي",
+        "المفتاح العام"
+      ],
+      "evidence": "Q1 d6196, Q2 d10646"
+    },
+    {
+      "canonical": "المفاتيح الرئيسة",
+      "variants": [
+        "المفاتيح الرئيسية",
+        "المفاتيح العامة"
+      ],
+      "evidence": "Q1–4 dialogue (34 occurrences)"
+    },
+    {
+      "canonical": "مفتاح رئيس",
+      "variants": [
+        "مفتاح رئيسي"
+      ],
+      "evidence": "Q1–4 dialogue"
+    },
+    {
+      "canonical": "مفاتيح رئيسة",
+      "variants": [
+        "مفاتيح رئيسية"
+      ],
+      "evidence": "Q1–4 dialogue (21 occurrences)"
+    },
+    {
+      "canonical": "مفتاحه الرئيس",
+      "variants": [
+        "مفتاحه الرئيسي"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفتاحها الرئيس",
+      "variants": [
+        "مفتاحها الرئيسي"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفتاحي الرئيس",
+      "variants": [
+        "مفتاحي الرئيسي"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفتاحهم الرئيس",
+      "variants": [
+        "مفتاحهم الرئيسي"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفتاحك الرئيس",
+      "variants": [
+        "مفتاحك الرئيسي"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفتاحنا الرئيس",
+      "variants": [
+        "مفتاحنا الرئيسي"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفتاحكم الرئيس",
+      "variants": [
+        "مفتاحكم الرئيسي"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفتاحان رئيسان",
+      "variants": [
+        "مفتاحان رئيسيان"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفاتيحهم الرئيسة",
+      "variants": [
+        "مفاتيحهم الرئيسية"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفاتيحها الرئيسة",
+      "variants": [
+        "مفاتيحها الرئيسية"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفاتيحك الرئيسة",
+      "variants": [
+        "مفاتيحك الرئيسية"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفاتيحنا الرئيسة",
+      "variants": [
+        "مفاتيحنا الرئيسية"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "مفاتيحهم الرئيسة",
+      "variants": [
+        "مفاتيحهم الرئيسيّة"
+      ],
+      "evidence": "Q1–4 official master-key stem"
+    },
+    {
+      "canonical": "ساحرة النشأة",
+      "variants": [
+        "ساحرة البدايات",
+        "ساحرة البداية",
+        "ساحرة المنشأ",
+        "ساحرة النشوء"
+      ],
+      "evidence": "Q4 d23467,d23551; tips_4_1_1"
+    },
+    {
+      "canonical": "ساحرة البعث",
+      "variants": [
+        "ساحرة الإحياء",
+        "ساحرة إحياء",
+        "ساحرة القيامة",
+        "ساحرة الانبعاث"
+      ],
+      "evidence": "Q4 d24286,d30439"
+    },
+    {
+      "canonical": "سحر البعث",
+      "variants": [
+        "سحر الإحياء",
+        "سحر القيامة",
+        "سحر الانبعاث"
+      ],
+      "evidence": "Q4 dialogue (7 occurrences)"
+    },
+    {
+      "canonical": "مؤتمر العائلة",
+      "variants": [
+        "اجتماع العائلة",
+        "اجتماع الأسرة",
+        "مؤتمر الأسرة"
+      ],
+      "evidence": "Q4 save_4_15; Q dialogue dominant"
+    },
+    {
+      "canonical": "المؤتمر العائلي",
+      "variants": [
+        "الاجتماع العائلي"
+      ],
+      "evidence": "Q dialogue (17 occurrences)"
+    },
+    {
+      "canonical": "مؤتمر عائلي",
+      "variants": [
+        "اجتماع عائلي"
+      ],
+      "evidence": "Q dialogue"
+    },
+    {
+      "canonical": "حجة غياب",
+      "variants": [
+        "حجة الغياب"
+      ],
+      "evidence": "Q dialogue dominant"
+    },
+    {
+      "canonical": "حجج غياب",
+      "variants": [
+        "حجج الغياب"
+      ],
+      "evidence": "Q dialogue dominant"
+    },
+    {
+      "canonical": "السم المضاد للسحر",
+      "variants": [
+        "السم المقاوم للسحر",
+        "السم المضاد للساحرات"
+      ],
+      "evidence": "Q4 dialogue"
+    },
+    {
+      "canonical": "مارياج سورسيير",
+      "variants": [
+        "مارياج سورسير",
+        "ماريج سورسيير",
+        "ماريّاج سورسيير"
+      ],
+      "evidence": "Q4 r_tips_4_1, save_4_06"
+    },
+    {
+      "canonical": "روكينجيما",
+      "variants": [
+        "روكنجيما",
+        "روكينشيما",
+        "روكنشيما"
+      ],
+      "evidence": "Q dialogue (207 occurrences)"
+    },
+    {
+      "canonical": "نيجيما",
+      "variants": [
+        "نييجيما",
+        "نيجيما"
+      ],
+      "evidence": "Q dialogue dominant"
+    },
+    {
+      "canonical": "أوشيروميا",
+      "variants": [
+        "اوشيروميا",
+        "أوشيروميه",
+        "أوشيروميّا",
+        "اوشيروميه"
+      ],
+      "evidence": "Q4 speaker names and profiles"
+    },
+    {
+      "canonical": "باتلر",
+      "variants": [
+        "باتلير",
+        "باتلار"
+      ],
+      "evidence": "Q4 name_but"
+    },
+    {
+      "canonical": "بياتريس",
+      "variants": [
+        "بياترس",
+        "بياتريتش",
+        "بياتريكس"
+      ],
+      "evidence": "Q4 name_bea"
+    },
+    {
+      "canonical": "إنجي",
+      "variants": [
+        "أينجي",
+        "إينجي",
+        "أنجي",
+        "آنجي",
+        "انجي"
+      ],
+      "evidence": "Q4 name_enj"
+    },
+    {
+      "canonical": "قينجي",
+      "variants": [
+        "غينجي",
+        "غنجي",
+        "جينجي",
+        "قنجي"
+      ],
+      "evidence": "Q4 name_gen"
+    },
+    {
+      "canonical": "قودا",
+      "variants": [
+        "غودا"
+      ],
+      "evidence": "Q4 name_goh"
+    },
+    {
+      "canonical": "كراوس",
+      "variants": [
+        "كراوز"
+      ],
+      "evidence": "Q4 name_cla"
+    },
+    {
+      "canonical": "كينزو",
+      "variants": [
+        "كينزوا"
+      ],
+      "evidence": "Q4 name_kin"
+    },
+    {
+      "canonical": "كيريي",
+      "variants": [
+        "كيرييه",
+        "كيريه"
+      ],
+      "evidence": "Q4 name_kir"
+    },
+    {
+      "canonical": "كوماساوا",
+      "variants": [
+        "كوماسوا"
+      ],
+      "evidence": "Q4 name_kum"
+    },
+    {
+      "canonical": "نانجو",
+      "variants": [
+        "نانغو"
+      ],
+      "evidence": "Q4 name_nan"
+    },
+    {
+      "canonical": "جيسيكا",
+      "variants": [
+        "جاسيكا",
+        "جيسكا"
+      ],
+      "evidence": "Q4 name_jes"
+    },
+    {
+      "canonical": "فيرجيليا",
+      "variants": [
+        "فيرغيليا"
+      ],
+      "evidence": "Q4 name_wal"
+    },
+    {
+      "canonical": "رونوف",
+      "variants": [
+        "رونوڤ",
+        "رونوفو",
+        "رونوفه"
+      ],
+      "evidence": "Q4 profile 2_ron_1; 184 Q dialogue occurrences"
+    },
+    {
+      "canonical": "ساكوتارو",
+      "variants": [
+        "ساكوتاروو"
+      ],
+      "evidence": "Q4 name_sak"
+    },
+    {
+      "canonical": "بيرنكاستل",
+      "variants": [
+        "بيرن كاستل",
+        "برنكاستل",
+        "بيرنكاستيل"
+      ],
+      "evidence": "Q4 name_ber"
+    },
+    {
+      "canonical": "لامداديلتا",
+      "variants": [
+        "لامبدا ديلتا",
+        "لامبداديلتا",
+        "لامدا ديلتا",
+        "لامدادلتا",
+        "المداديلتا"
+      ],
+      "evidence": "Q4 name_lam; Q dialogue"
+    },
+    {
+      "canonical": "كوماساوا تشيو",
+      "variants": [
+        "كوماساوا تشيّو"
+      ],
+      "evidence": "Q4 chars_4_kum_1"
+    },
+    {
+      "canonical": "نانجو تيروماسا",
+      "variants": [],
+      "evidence": "Q4 chars_4_nan_1"
+    },
+    {
+      "canonical": "قودا توشيرو",
+      "variants": [],
+      "evidence": "Q4 chars_4_goh_1"
+    },
+    {
+      "canonical": "كاسومي",
+      "variants": [],
+      "evidence": "Q4 name_kas"
+    },
+    {
+      "canonical": "أماكوسا جوزا",
+      "variants": [
+        "اماكوسا جوزا",
+        "أماكوسا جوزاه"
+      ],
+      "evidence": "Q4 chars_4_3_ama_1"
+    },
+    {
+      "canonical": "القبطان كاواباتا",
+      "variants": [
+        "الكابتن كاواباتا",
+        "الكابتين كاواباتا"
+      ],
+      "evidence": "Q4 chars_4_3_kwa_1"
+    },
+    {
+      "canonical": "الأستاذ أوتسوكي",
+      "variants": [
+        "البروفيسور أوتسوكي",
+        "الأستاذ آوتسوكي"
+      ],
+      "evidence": "Q4 chars_4_3_pro_1"
+    },
+    {
+      "canonical": "أوكونوقي تيتسورو",
+      "variants": [],
+      "evidence": "Q4 chars_4_3_oko_1"
+    },
+    {
+      "canonical": "الساحرة الذهبية",
+      "variants": [],
+      "evidence": "Q4 episode titles and character profiles"
+    },
+    {
+      "canonical": "الساحرة الأزلية",
+      "variants": [
+        "الساحرة اللانهائية",
+        "الساحرة الأبدية"
+      ],
+      "evidence": "Q4 character profiles (true title only)"
+    },
+    {
+      "canonical": "ساحرة المعجزات",
+      "variants": [],
+      "evidence": "Q4 chars_4_2_ber_1"
+    },
+    {
+      "canonical": "الأرض الذهبية",
+      "variants": [],
+      "evidence": "Q4 name/profile"
+    },
+    {
+      "canonical": "الحقيقة الحمراء",
+      "variants": [],
+      "evidence": "Q dialogue"
+    },
+    {
+      "canonical": "الحقيقة الزرقاء",
+      "variants": [],
+      "evidence": "Q dialogue"
+    },
+    {
+      "canonical": "صندوق القط",
+      "variants": [
+        "صندوق القطة"
+      ],
+      "evidence": "Q dialogue (short form)"
+    },
+    {
+      "canonical": "صندوق قطة شرودينغر",
+      "variants": [
+        "صندوق قط شرودينغر",
+        "صندوق القط شرودينغر",
+        "صندوق قطة شرودنغر",
+        "صندوق قطة شرودينجر"
+      ],
+      "evidence": "Q3 d17253; Q4 d22692"
+    },
+    {
+      "canonical": "الغرفة المغلقة",
+      "variants": [
+        "الغرفة المقفلة",
+        "الغرفة الموصدة"
+      ],
+      "evidence": "Q dialogue"
+    },
+    {
+      "canonical": "دليل الشيطان",
+      "variants": [
+        "برهان الشيطان",
+        "إثبات الشيطان"
+      ],
+      "evidence": "Q dialogue"
+    },
+    {
+      "canonical": "طلب التكرار",
+      "variants": [
+        "طلب الإعادة"
+      ],
+      "evidence": "Q dialogue"
+    },
+    {
+      "canonical": "الدائرة المغلقة",
+      "variants": [],
+      "evidence": "Q dialogue"
+    },
+    {
+      "canonical": "دار الإنجيل",
+      "variants": [
+        "بيت الإنجيل",
+        "منزل الإنجيل"
+      ],
+      "evidence": "Q4 dialogue"
+    },
+    {
+      "canonical": "رئيس العائلة",
+      "variants": [
+        "زعيم العائلة",
+        "رأس العائلة",
+        "رئيس الأسرة"
+      ],
+      "evidence": "Q4 profile"
+    },
+    {
+      "canonical": "كتاب السحر",
+      "variants": [
+        "كتاب الطلاسم"
+      ],
+      "evidence": "Q4 r_tips_4_3 (only grimoire terminology)"
+    },
+    {
+      "canonical": "منظومة سحرية",
+      "variants": [
+        "نظام سحري"
+      ],
+      "evidence": "Q4 r_tips_4_2"
+    },
+    {
+      "canonical": "منظومة السحر",
+      "variants": [
+        "نظام السحر"
+      ],
+      "evidence": "Q4 tips_4_2_1"
+    },
+    {
+      "canonical": "فورودو إريكا",
+      "variants": [
+        "فورودو إيريكا"
+      ],
+      "evidence": "Answers canonical; A-only new character"
+    },
+    {
+      "canonical": "ديلانور",
+      "variants": [
+        "دالنور",
+        "دلانور"
+      ],
+      "evidence": "Answers canonical; A-only new character"
+    },
+    {
+      "canonical": "غيرترود",
+      "variants": [
+        "قيرترود"
+      ],
+      "evidence": "Answers canonical; A-only new character"
+    },
+    {
+      "canonical": "ويلارد",
+      "variants": [
+        "ويالرد",
+        "ويلرد"
+      ],
+      "evidence": "Answers canonical; A-only new character"
+    },
+    {
+      "canonical": "هاتشيجو توهيا",
+      "variants": [
+        "هاتشيجو تويا"
+      ],
+      "evidence": "Answers canonical; A-only new character"
+    },
+    {
+      "canonical": "فيذرين أوغوستوس أورورا",
+      "variants": [],
+      "evidence": "Answers canonical"
+    },
+    {
+      "canonical": "شياستر",
+      "variants": [
+        "تشياستر",
+        "تشيستر",
+        "شيستر"
+      ],
+      "evidence": "Q3 r_tips_3_4"
+    },
+    {
+      "canonical": "فوكوين",
+      "variants": [
+        "فوكوإن",
+        "فوكو إين",
+        "فوكو إِن",
+        "فوكو ان"
+      ],
+      "evidence": "Q4 dialogue (6 occurrences)"
+    },
+    {
+      "canonical": "المجلس الأعلى",
+      "variants": [
+        "مجلس الشيوخ",
+        "المجلس الاعلى"
+      ],
+      "evidence": "Q3 d18131, witch recommendation (Senate)"
+    },
+    {
+      "canonical": "سيّد النطاق",
+      "variants": [
+        "سيّد الإقليم",
+        "سيد الإقليم",
+        "سيّد الإِقليم"
+      ],
+      "evidence": "Q4 tips_4_5_1 defines territory as نطاق السيطرة; new title territory lord"
+    },
+    {
+      "canonical": "سيّدة النطاق",
+      "variants": [
+        "سيّدة الإقليم",
+        "سيدة الإقليم"
+      ],
+      "evidence": "Q4 tips_4_5_1"
+    },
+    {
+      "canonical": "سيّد نطاق",
+      "variants": [
+        "سيّد إقليم",
+        "سيد إقليم"
+      ],
+      "evidence": "Q4 tips_4_5_1"
+    },
+    {
+      "canonical": "سيّدة نطاق",
+      "variants": [
+        "سيّدة إقليم",
+        "سيدة إقليم"
+      ],
+      "evidence": "Q4 tips_4_5_1"
+    },
+    {
+      "canonical": "نطاق سيطرة باتلر",
+      "variants": [
+        "إقليم باتلر"
+      ],
+      "evidence": "Q4 tips_4_5_1"
+    },
+    {
+      "canonical": "نطاقنا",
+      "variants": [
+        "إقليمنا"
+      ],
+      "evidence": "Q4 tips_4_5_1"
+    },
+    {
+      "canonical": "نطاق سيطرتي",
+      "variants": [
+        "إقليمي"
+      ],
+      "evidence": "Q4 tips_4_5_1"
+    },
+    {
+      "canonical": "نطاق السيطرة",
+      "variants": [
+        "إقليم السيطرة"
+      ],
+      "evidence": "Q4 tips_4_5_1"
+    },
+    {
+      "canonical": "النطاق",
+      "variants": [
+        "الإقليم"
+      ],
+      "evidence": "Q4 tips_4_5_1 (magical territory)"
+    },
+    {
+      "canonical": "نطاق",
+      "variants": [
+        "إقليم"
+      ],
+      "evidence": "Q4 tips_4_5_1 (magical territory)"
+    },
+    {
+      "canonical": "الساحرات الرحّل",
+      "variants": [
+        "الساحرات المتجوّلات",
+        "ساحرات ارتياد المسرح المتجوّلات",
+        "الساحرات الرحّالات"
+      ],
+      "evidence": "Q4 r_tips_4_6 (Voyagers, distinct from Theatergoing)"
+    },
+    {
+      "canonical": "ساحرة رحّالة",
+      "variants": [
+        "ساحرة ارتياد المسرح المتجوّلة"
+      ],
+      "evidence": "Q4 tips_4_5_1"
+    },
+    {
+      "canonical": "الرحّل",
+      "variants": [
+        "الرحّالات"
+      ],
+      "evidence": "Q4 r_tips_4_6"
+    },
+    {
+      "canonical": "سحر النشأة",
+      "variants": [
+        "سحر البدايات"
+      ],
+      "evidence": "Q4 Witch of Origins"
+    },
+    {
+      "canonical": "سيّد اللعبة",
+      "variants": [
+        "حاكم اللعبة"
+      ],
+      "evidence": "Answers formal title Game Master"
+    },
+    {
+      "canonical": "سيّدة اللعبة",
+      "variants": [
+        "حاكمة اللعبة"
+      ],
+      "evidence": "Answers formal title Game Master"
+    },
+    {
+      "canonical": "للنسر أحادي الجناح",
+      "variants": [
+        "للنسر ذي الجناح الواحد",
+        "للنسر ذو الجناح الواحد",
+        "للنسر ذا الجناح الواحد"
+      ],
+      "evidence": "Q1 d1866,d3040"
+    },
+    {
+      "canonical": "للمفاتيح الرئيسة",
+      "variants": [
+        "للمفاتيح الرئيسية"
+      ],
+      "evidence": "Q1–4 master key"
+    },
+    {
+      "canonical": "للمفتاح الرئيس",
+      "variants": [
+        "للمفتاح الرئيسي"
+      ],
+      "evidence": "Q1–4 master key"
+    },
+    {
+      "canonical": "أدب الغموض",
+      "variants": [
+        "أدب الألغاز"
+      ],
+      "evidence": "Q dialogue uses روايات الغموض for the mystery genre"
+    },
+    {
+      "canonical": "روايات الغموض",
+      "variants": [
+        "روايات الألغاز"
+      ],
+      "evidence": "Q1 d3331, d6069"
+    },
+    {
+      "canonical": "رواية غموض",
+      "variants": [
+        "رواية ألغاز"
+      ],
+      "evidence": "Q dialogue"
+    },
+    {
+      "canonical": "سوماديرا كاسومي",
+      "variants": [],
+      "evidence": "Q4 name_kas"
+    },
+    {
+      "canonical": "كاواباتا",
+      "variants": [],
+      "evidence": "Q4 name_kaw"
+    },
+    {
+      "canonical": "أوتسوكي",
+      "variants": [],
+      "evidence": "Q4 name_pro"
+    },
+    {
+      "canonical": "تشيو",
+      "variants": [
+        "تشيّو"
+      ],
+      "evidence": "Q4 name_kum"
+    },
+    {
+      "canonical": "نطاقًا",
+      "variants": [
+        "إقليمًا"
+      ],
+      "evidence": "Q4 tips_4_5_1 (magic territory, accusative)"
+    }
+  ]
+}

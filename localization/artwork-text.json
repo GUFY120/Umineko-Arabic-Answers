@@ -1,0 +1,1999 @@
+[
+  {
+    "alias": "end_5a",
+    "source": "graphics/locale_en/end_5a.png",
+    "style": "credits-roll"
+  },
+  {
+    "alias": "end_5c",
+    "source": "graphics/locale_en/end_5c.png",
+    "style": "credits-production"
+  },
+  {
+    "alias": "t_txt_ep5",
+    "source": "graphics/menu_en/title/chiru/title1_text_ep5.png",
+    "style": "episode",
+    "heading": [
+      "الحلقة 5",
+      "نهاية الساحرة الذهبية"
+    ],
+    "body": [
+      "صباح الخيرات.",
+      "أتمنى لك أن تستمتع باللعبة الجديدة مع سيّدها الجديد.",
+      "",
+      "أقول هذا، مع أنّ اللعبة قد بلغت ذروتها بالفعل.",
+      "لقد حُوصر الجاني، ولم يبقَ سوى إعلان «كش مات».",
+      "ولا بدّ أنّك ستلحظ شيئًا لم يكن يتّضح لك من قبل.",
+      "",
+      "مستوى الصعوبة سهلٌ إلى حدٍّ ما.",
+      "أيّ شيءٍ عسى أن يخدعك الآن...؟"
+    ]
+  },
+  {
+    "alias": "t_txt_ep6",
+    "source": "graphics/menu_en/title/chiru/title1_text_ep6.png",
+    "style": "episode",
+    "heading": [
+      "الحلقة 6",
+      "فجر الساحرة الذهبية"
+    ],
+    "body": [
+      "صباح الخيرات.",
+      "حان أخيرًا أن يُرفع الستار عن لعبة باتلر-ساما.",
+      "",
+      "فلنراقب المواجهة من الجانب الآخر لرقعة الشطرنج.",
+      "أتراه ينجح في أداء دور سيّد اللعبة الشاقّ؟",
+      "",
+      "لم يعد ثمّة مستوى صعوبة.",
+      "فما ستراه الآن اعترافٌ، وقد انقضى وقت التلميحات."
+    ]
+  },
+  {
+    "alias": "t_txt_ep7",
+    "source": "graphics/menu_en/title/chiru/title1_text_ep7.png",
+    "style": "episode",
+    "heading": [
+      "الحلقة 7",
+      "مرثية الساحرة الذهبية"
+    ],
+    "body": [
+      "صباح الخيرات.",
+      "اليوم موعد جنازة الساحرة الذهبية ولعبتها.",
+      "",
+      "انقضت أيام اللعبة، ولم يبقَ منها سوى الذكريات العزيزة.",
+      "هنا تنكشف الحقيقة القاسية الباردة،",
+      "وهنا تلقى اللعبة حتفها...",
+      "",
+      "فيها شيءٌ من الصعوبة."
+    ]
+  },
+  {
+    "alias": "t_txt_ep8",
+    "source": "graphics/menu_en/title/chiru/title1_text_ep8.png",
+    "style": "episode",
+    "heading": [
+      "الحلقة 8",
+      "غسق الساحرة الذهبية"
+    ],
+    "body": [
+      "صباح الخيرات.",
+      "لهذا الوداع في نفسي من الحزن مثل ما له في نفسك.",
+      "",
+      "أعددتُ لهذه الليلة حفلة وداعٍ تتخلّلها مسابقة،",
+      "فلا تتردّد في المشاركة.",
+      "",
+      "مستوى الصعوبة منخفضٌ، ولكن لا تستخفّ به.",
+      "إنّها فرصتك الأخيرة، فلمَ لا تشارك بنفسك؟"
+    ]
+  },
+  {
+    "alias": "dai_1",
+    "source": "graphics/locale_en/dai/dai_1.png",
+    "style": "twilight",
+    "body": [
+      "الغسق الأول"
+    ]
+  },
+  {
+    "alias": "dai_2",
+    "source": "graphics/locale_en/dai/dai_2.png",
+    "style": "twilight",
+    "body": [
+      "الغسق الثاني"
+    ]
+  },
+  {
+    "alias": "dai_4",
+    "source": "graphics/locale_en/dai/dai_4.png",
+    "style": "twilight",
+    "body": [
+      "الغسق الرابع"
+    ]
+  },
+  {
+    "alias": "dai_56",
+    "source": "graphics/locale_en/dai/dai_56.png",
+    "style": "twilight",
+    "body": [
+      "الغسقان الخامس والسادس"
+    ]
+  },
+  {
+    "alias": "dai_7",
+    "source": "graphics/locale_en/dai/dai_7.png",
+    "style": "twilight",
+    "body": [
+      "الغسق السابع"
+    ]
+  },
+  {
+    "alias": "dai_8",
+    "source": "graphics/locale_en/dai/dai_8.png",
+    "style": "twilight",
+    "body": [
+      "الغسق الثامن"
+    ]
+  },
+  {
+    "alias": "ep8ed_01",
+    "source": "graphics/locale_en/ep8ed_01.png",
+    "style": "ending",
+    "body": [
+      "لقد أطلتَ غيابك يا باتلررر."
+    ]
+  },
+  {
+    "alias": "ep8ed_02",
+    "source": "graphics/locale_en/ep8ed_02.png",
+    "style": "ending",
+    "body": [
+      "......آسف. تأخّرتُ كثيرًا."
+    ]
+  },
+  {
+    "alias": "ep8ed_03",
+    "source": "graphics/locale_en/ep8ed_03.png",
+    "style": "ending",
+    "body": [
+      "ما لك جالسًا على كرسيٍّ متحرّكٍ هكذا؟",
+      "هيا، خذ بيدي وانهض."
+    ]
+  },
+  {
+    "alias": "ep8ed_04",
+    "source": "graphics/locale_en/ep8ed_04.png",
+    "style": "ending",
+    "body": [
+      "تقدّمت بياتو... ومدّت يدها إلى باتلر الجالس على كرسيّه المتحرّك.",
+      "فأمسك باتلر...... بيدها...... ونهض ببطء......"
+    ]
+  },
+  {
+    "alias": "ep8ed_05",
+    "source": "graphics/locale_en/ep8ed_05.png",
+    "style": "ending",
+    "body": [
+      ".........أنا..............."
+    ]
+  },
+  {
+    "alias": "ep8ed_06",
+    "source": "graphics/locale_en/ep8ed_06.png",
+    "style": "ending",
+    "body": [
+      "اسمع. لقد اجتمعنا هنا جميعًا أخيرًا.",
+      "الليلة ستُبعث الأرض الذهبية في هذا المكان."
+    ]
+  },
+  {
+    "alias": "ep8ed_07",
+    "source": "graphics/locale_en/ep8ed_07.png",
+    "style": "ending",
+    "body": [
+      "استُقبل باتلر بعاصفةٍ من التصفيق."
+    ]
+  },
+  {
+    "alias": "ep8ed_08",
+    "source": "graphics/locale_en/ep8ed_08.png",
+    "style": "ending",
+    "body": [
+      "كانوا كلّهم هناك.",
+      "كلّهم، كلّهم، كلّهم."
+    ]
+  },
+  {
+    "alias": "ep8ed_09",
+    "source": "graphics/locale_en/ep8ed_09.png",
+    "style": "ending",
+    "body": [
+      "ثمّ احتضنت بياتو باتلر.",
+      "ضمّته إليها بقوّةٍ، ......وكأنّها لن تفلته أبدًا."
+    ]
+  },
+  {
+    "alias": "ep8ed_10",
+    "source": "graphics/locale_en/ep8ed_10.png",
+    "style": "ending",
+    "body": [
+      "كم أنا...... سعيدةٌ بعودتك......"
+    ]
+  },
+  {
+    "alias": "ep8ed_11",
+    "source": "graphics/locale_en/ep8ed_11.png",
+    "style": "ending",
+    "body": [
+      "لقد عدت. سامحيني على تأخّري."
+    ]
+  },
+  {
+    "alias": "ep8ed_12",
+    "source": "graphics/locale_en/ep8ed_12.png",
+    "style": "ending",
+    "body": [
+      "......لن أفلتك مرّةً أخرى."
+    ]
+  },
+  {
+    "alias": "ep8ed_13",
+    "source": "graphics/locale_en/ep8ed_13.png",
+    "style": "ending",
+    "body": [
+      "أجل. وأنا أيضًا لن أفلتك."
+    ]
+  },
+  {
+    "alias": "ep8ed_14",
+    "source": "graphics/locale_en/ep8ed_14.png",
+    "style": "ending",
+    "body": [
+      "سنبقى معًا إلى الأبد."
+    ]
+  },
+  {
+    "alias": "oct_5_1985",
+    "source": "graphics/locale_en/oct_5_1985.png",
+    "style": "date",
+    "body": [
+      "مؤتمر العائلة في العام السابق",
+      "الخامس من أكتوبر 1985",
+      "1985年10月5日"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_1",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_01.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الأوّل",
+      "سحر المعجزات"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_2",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_02.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الثاني",
+      "لغزٌ على أصوله"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_3",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_03.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الثالث",
+      "حاجز الغرفة المغلقة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_4",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_04.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الرابع",
+      "فورودو إريكا",
+      "السبت، الرابع من أكتوبر، 1986، 11:00"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_5",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_05.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الخامس",
+      "ساحرة المعجزات",
+      "السبت، الرابع من أكتوبر، 1986، 19:00"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_6",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_06.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل السادس",
+      "الذين يبلغونها",
+      "السبت، الرابع من أكتوبر، 1986، 22:00"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_7",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_07.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل السابع",
+      "الدراما الذهبية المحمومة",
+      "السبت، الرابع من أكتوبر، 1986، 22:47"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_8",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_08.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الثامن",
+      "مؤتمر العائلة الحقيقي",
+      "السبت، الرابع من أكتوبر، 1986، 23:49"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_9",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_09.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل التاسع",
+      "ثأرٌ عمره تسعة عشر عامًا"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_10",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_10.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل العاشر",
+      "صباح المأساة",
+      "الأحد، الخامس من أكتوبر، 1986، 7:00"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_11",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_11.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الحادي عشر",
+      "عشرة أوتادٍ تخترق الساحرات",
+      "الأحد، الخامس من أكتوبر، 1986، 8:04"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_12",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_12.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الثاني عشر",
+      "الاستدلال والمعاينة",
+      "الأحد، الخامس من أكتوبر، 1986، 11:00"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_13",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_13.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الثالث عشر",
+      "الخزانة",
+      "الأحد، الخامس من أكتوبر، 1986، 12:33"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_14",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_14.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الرابع عشر",
+      "المحكمة الكبرى للأوهام",
+      "الأحد، الخامس من أكتوبر، 1986، 24:00"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_15",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_15.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة، الفصل الخامس عشر",
+      "الانتقام بعد تسعة عشر عامًا",
+      "الأحد، الخامس من أكتوبر، 1986، الوقت مجهول"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_op",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_op.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة",
+      "المقدّمة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_tea",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_tea.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة",
+      "حفلة الشاي"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_5_ura",
+    "source": "graphics/menu_en/r_click_menu/chapters/5_ura.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الخامسة",
+      "؟؟؟؟"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_1",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_01.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الأوّل",
+      "ساحرة ارتياد المسرح"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_2",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_02.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الثاني",
+      "سيّد اللعبة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_3",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_03.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الثالث",
+      "المشاعر الصادقة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_4",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_04.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الرابع",
+      "الضيف المزعج"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_5",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_05.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الخامس",
+      "منبع السحر"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_6",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_06.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل السادس",
+      "العشّاق",
+      "السبت، الرابع من أكتوبر، 1986، 22:03"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_7",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_07.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل السابع",
+      "سحر التأويل المغاير",
+      "السبت، الرابع من أكتوبر، 1986، 22:59"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_8",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_08.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الثامن",
+      "زيبار وفورفور"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_9",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_09.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل التاسع",
+      "الاعتماد على النفس"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_10",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_10.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل العاشر",
+      "ندم العشّاق",
+      "الأحد، الخامس من أكتوبر، 1986، 0:07"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_11",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_11.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الحادي عشر",
+      "مصير مَن لا يقاتلون",
+      "الأحد، الخامس من أكتوبر، 1986، 0:12"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_12",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_12.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الثاني عشر",
+      "زيارة مسارح الجرائم",
+      "الأحد، الخامس من أكتوبر، 1986، 1:11"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_13",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_13.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الثالث عشر",
+      "إعلان المحقّق"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_14",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_14.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الرابع عشر",
+      "تناقضٌ صغير",
+      "الأحد، الخامس من أكتوبر، 1986، 2:22"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_15",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_15.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الخامس عشر",
+      "خطأٌ منطقيّ",
+      "الأحد، الخامس من أكتوبر، 1986، 2:34"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_16",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_16.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل السادس عشر",
+      "مراسم زفاف الشياطين"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_17",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_17.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل السابع عشر",
+      "مبارزة العشّاق"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_18",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_18.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة، الفصل الثامن عشر",
+      "الحقيقة الحمراء والحقيقة الزرقاء"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_op",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_op.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة",
+      "المقدّمة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_tea",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_tea.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة",
+      "حفلة الشاي"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_6_ura",
+    "source": "graphics/menu_en/r_click_menu/chapters/6_ura.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السادسة",
+      "؟؟؟؟"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_1",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_01.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الأوّل",
+      "مقتل بياتريس"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_2",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_02.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الثاني",
+      "اعتراف روزا"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_3",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_03.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الثالث",
+      "أوشيروميا كينزو"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_4",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_04.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الرابع",
+      "جمهورية سالو"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_5",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_05.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الخامس",
+      "الساحرة التي أتت من البحر"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_6",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_06.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل السادس",
+      "ميلاد بياتريس"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_7",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_07.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل السابع",
+      "حكاية الشبح في غرفة كبار الضيوف"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_8",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_08.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الثامن",
+      "ها هو الجاني"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_9",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_09.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل التاسع",
+      "حياةٌ جديدة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_10",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_10.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل العاشر",
+      "الصديق الأوّل"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_11",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_11.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الحادي عشر",
+      "أيّامٌ من الوجد"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_12",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_12.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الثاني عشر",
+      "أيّامٌ جديدة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_13",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_13.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الثالث عشر",
+      "عنصرٌ جديد"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_14",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_14.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الرابع عشر",
+      "أيّام المحنة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_15",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_15.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الخامس عشر",
+      "برعم الحبّ، جذر الحبّ"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_16",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_16.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل السادس عشر",
+      "الرحلة إلى الأرض الذهبية"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_17",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_17.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل السابع عشر",
+      "يوم عادت الساحرة إلى الحياة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_18",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_18.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة، الفصل الثامن عشر",
+      "تبدّد وهم الساحرة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_op",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_op.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة",
+      "المقدّمة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_tea",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_tea.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة",
+      "حفلة الشاي"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_7_ura",
+    "source": "graphics/menu_en/r_click_menu/chapters/7_ura.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة السابعة",
+      "؟؟؟؟"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_1",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_01.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الأوّل",
+      "إلى روكينجيما"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_2",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_02.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الثاني",
+      "إنجي ذات الأعوام الستّة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_3",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_03.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الثالث",
+      "إعادة الذهب"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_4",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_04.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الرابع",
+      "حفل الهالوين"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_5",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_05.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الخامس",
+      "مسابقة الألغاز (النصف الأوّل)"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_6",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_06.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل السادس",
+      "مسابقة الألغاز (السؤال الأوّل)"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_7",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_07.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل السابع",
+      "مسابقة الألغاز (النصف الثاني)"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_8",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_08.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الثامن",
+      "وليمة الساحرات والبشر"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_9",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_09.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل التاسع",
+      "لغز بيرن"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_10",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_10.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل العاشر",
+      "الزائر الذي تأخّر"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_11",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_11.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الحادي عشر",
+      "آثار خربشات القطّ الأسود"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_12",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_12.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الثاني عشر",
+      "هاتشيجو توهيا"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_13",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_13.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الثالث عشر",
+      "كتاب الحقيقة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_14",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_14.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الرابع عشر",
+      "هاتشيجو إيكوكو"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_15",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_15.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل الخامس عشر",
+      "حصار الأسطول"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_16",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_16.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة، الفصل السادس عشر",
+      "اختيار إنجي"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_op",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_op.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة",
+      "المقدّمة"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_tea",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_tea.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة",
+      "حفلة الشاي"
+    ]
+  },
+  {
+    "alias": "r_click_chapters_8_ura",
+    "source": "graphics/menu_en/r_click_menu/chapters/8_ura.png",
+    "style": "chapter",
+    "body": [
+      "الحلقة الثامنة",
+      "؟؟؟؟"
+    ]
+  },
+  {
+    "alias": "comment1",
+    "source": "graphics/locale_en/comment/comment1.png",
+    "style": "evidence",
+    "heading": [
+      "الجانية هي",
+      "أوشيروميا ناتسوهي."
+    ],
+    "body": [
+      "فناتسوهي وحدها لا تملك حجة غياب."
+    ]
+  },
+  {
+    "alias": "comment2",
+    "source": "graphics/locale_en/comment/comment2.png",
+    "style": "evidence",
+    "heading": [
+      "لا يمكن الجزم بأنّ",
+      "ناتسوهي هي الجانية."
+    ],
+    "body": [
+      "ما دام ثمّة آخرون لا يملكون حجة غياب."
+    ]
+  },
+  {
+    "alias": "comment3",
+    "source": "graphics/locale_en/comment/comment3.png",
+    "style": "evidence",
+    "heading": [
+      "الجانية هي",
+      "أوشيروميا ناتسوهي."
+    ],
+    "body": [
+      "فلكلّ مَن سواها حجة غياب، كما سنُثبت."
+    ]
+  },
+  {
+    "alias": "comment4",
+    "source": "graphics/locale_en/comment/comment4.png",
+    "style": "evidence",
+    "heading": [
+      "لا يمكن الجزم بأنّ",
+      "ناتسوهي هي الجانية."
+    ],
+    "body": [
+      "ففي نهاية المطاف،",
+      "أليس من الممكن أنّ كوماساوا ارتكبت الجريمة وهي في بيت الضيافة؟",
+      "أليس من الممكن أنّ قودا ارتكب الجريمة وهو في بيت الضيافة؟"
+    ]
+  },
+  {
+    "alias": "comment5",
+    "source": "graphics/locale_en/comment/comment5.png",
+    "style": "evidence",
+    "heading": [
+      "لكوماساوا حجة غياب."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment6",
+    "source": "graphics/locale_en/comment/comment6.png",
+    "style": "evidence",
+    "heading": [
+      "لقودا حجة غياب."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment7",
+    "source": "graphics/locale_en/comment/comment7.png",
+    "style": "evidence",
+    "heading": [
+      "لم تقع أيّ جريمة قتل",
+      "قبل الساعة 24:00."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment8",
+    "source": "graphics/locale_en/comment/comment8.png",
+    "style": "evidence",
+    "heading": [
+      "نؤكّد أنّ جورج",
+      "ومَن معه قد ماتوا."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment9",
+    "source": "graphics/locale_en/comment/comment9.png",
+    "style": "evidence",
+    "heading": [
+      "ثبت أنّ مَن قيل إنّهم في القصر",
+      "عند الساعة 24:00",
+      "كانوا فيه فعلًا."
+    ],
+    "body": [
+      "إضافة:",
+      "ثبت أيضًا أنّ أحدًا منهم لم يبرح القصر قبل الساعة 1:00.",
+      "(باستثناء ناتسوهي)"
+    ]
+  },
+  {
+    "alias": "comment10",
+    "source": "graphics/locale_en/comment/comment10.png",
+    "style": "evidence",
+    "heading": [
+      "أليس من الممكن أنّ نانجو",
+      "ارتكب الجريمة وهو في بيت الضيافة؟"
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment11",
+    "source": "graphics/locale_en/comment/comment11.png",
+    "style": "evidence",
+    "heading": [
+      "لنانجو حجة غياب."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment12",
+    "source": "graphics/locale_en/comment/comment12.png",
+    "style": "evidence",
+    "heading": [
+      "أليس من الممكن أنّ باتلر",
+      "ارتكب الجريمة وهو في بيت الضيافة؟"
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment13",
+    "source": "graphics/locale_en/comment/comment13.png",
+    "style": "evidence",
+    "heading": [
+      "يستحيل أن يكون باتلر",
+      "هو مَن ارتكب الجريمة."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment14",
+    "source": "graphics/locale_en/comment/comment14.png",
+    "style": "evidence",
+    "heading": [
+      "يستحيل أن تكون الجريمة قد وقعت",
+      "بعد الساعة 3:00."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment15",
+    "source": "graphics/locale_en/comment/comment15.png",
+    "style": "evidence",
+    "heading": [
+      "ماذا لو ارتكب أحد المقيمين في القصر الجريمة",
+      "بين الساعة 24:00 والساعة 3:00؟"
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment16",
+    "source": "graphics/locale_en/comment/comment16.png",
+    "style": "evidence",
+    "heading": [
+      "ماذا لو أمكن بلوغ الطابق الثاني",
+      "دون المرور بإريكا في صالة الاستقبال؟"
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment17",
+    "source": "graphics/locale_en/comment/comment17.png",
+    "style": "evidence",
+    "heading": [
+      "لا سبيل إلى بلوغ الطابق الثاني",
+      "دون المرور بصالة الاستقبال."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment18",
+    "source": "graphics/locale_en/comment/comment18.png",
+    "style": "evidence",
+    "heading": [
+      "لم يكن ارتكاب الجريمة ممكنًا",
+      "إلا بين الساعة 24:00 والساعة 1:00."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment19",
+    "source": "graphics/locale_en/comment/comment19.png",
+    "style": "evidence",
+    "heading": [
+      "باستثناء ناتسوهي وكراوس وقينجي،",
+      "لم يبرح أحدٌ ممّن كانوا في القصر",
+      "القصرَ قبل الساعة 1:00."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment20",
+    "source": "graphics/locale_en/comment/comment20.png",
+    "style": "evidence",
+    "heading": [
+      "أليس من الممكن أنّ قينجي",
+      "ارتكب الجريمة وهو في القصر؟"
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment21",
+    "source": "graphics/locale_en/comment/comment21.png",
+    "style": "evidence",
+    "heading": [
+      "مقتل قينجي أيضًا محصورٌ",
+      "بين الساعة 24:00 والساعة 1:00."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment22",
+    "source": "graphics/locale_en/comment/comment22.png",
+    "style": "evidence",
+    "heading": [
+      "لقينجي حجة غياب."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment23",
+    "source": "graphics/locale_en/comment/comment23.png",
+    "style": "evidence",
+    "heading": [
+      "أليس من الممكن أنّ كراوس",
+      "ارتكب الجريمة وهو في القصر؟"
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment24",
+    "source": "graphics/locale_en/comment/comment24.png",
+    "style": "evidence",
+    "heading": [
+      "أوشيروميا كراوس",
+      "ليس الجاني."
+    ],
+    "body": []
+  },
+  {
+    "alias": "comment25",
+    "source": "graphics/locale_en/comment/comment25.png",
+    "style": "evidence",
+    "heading": [
+      "باستثناء ناتسوهي،",
+      "لكلّ مَن كان في القصر حجة غياب."
+    ],
+    "body": []
+  },
+  {
+    "alias": "cas_ep5_1",
+    "source": "graphics/locale_en/cas/cas_ep5_1.png",
+    "style": "cast",
+    "body": [
+      "الشخصيّات"
+    ]
+  },
+  {
+    "alias": "cas_ep5_2",
+    "source": "graphics/locale_en/cas/cas_ep5_2.png",
+    "style": "cast",
+    "body": [
+      "أوشيروميا باتلر"
+    ]
+  },
+  {
+    "alias": "cas_ep5_3",
+    "source": "graphics/locale_en/cas/cas_ep5_3.png",
+    "style": "cast",
+    "body": [
+      "فورودو إريكا"
+    ]
+  },
+  {
+    "alias": "cas_ep5_4",
+    "source": "graphics/locale_en/cas/cas_ep5_4.png",
+    "style": "cast",
+    "body": [
+      "ديلانور أ. نوكس"
+    ]
+  },
+  {
+    "alias": "cas_ep5_5",
+    "source": "graphics/locale_en/cas/cas_ep5_5.png",
+    "style": "cast",
+    "body": [
+      "لامداديلتا"
+    ]
+  },
+  {
+    "alias": "cas_ep5_6",
+    "source": "graphics/locale_en/cas/cas_ep5_6.png",
+    "style": "cast",
+    "body": [
+      "بيرنكاستل"
+    ]
+  },
+  {
+    "alias": "cas_ep5_7",
+    "source": "graphics/locale_en/cas/cas_ep5_7.png",
+    "style": "cast",
+    "body": [
+      "بياتريس"
+    ]
+  },
+  {
+    "alias": "alibi0",
+    "source": "graphics/locale_en/alibi/alibi0.png",
+    "style": "alibi",
+    "cleared": 0
+  },
+  {
+    "alias": "alibi1",
+    "source": "graphics/locale_en/alibi/alibi1.png",
+    "style": "alibi",
+    "cleared": 1
+  },
+  {
+    "alias": "alibi2",
+    "source": "graphics/locale_en/alibi/alibi2.png",
+    "style": "alibi",
+    "cleared": 2
+  },
+  {
+    "alias": "alibi3",
+    "source": "graphics/locale_en/alibi/alibi3.png",
+    "style": "alibi",
+    "cleared": 3
+  },
+  {
+    "alias": "alibi4",
+    "source": "graphics/locale_en/alibi/alibi4.png",
+    "style": "alibi",
+    "cleared": 4
+  },
+  {
+    "alias": "alibi5",
+    "source": "graphics/locale_en/alibi/alibi5.png",
+    "style": "alibi",
+    "cleared": 5
+  },
+  {
+    "alias": "alibi6",
+    "source": "graphics/locale_en/alibi/alibi6.png",
+    "style": "alibi",
+    "cleared": 6
+  },
+  {
+    "alias": "alibi7",
+    "source": "graphics/locale_en/alibi/alibi7.png",
+    "style": "alibi",
+    "cleared": 7
+  },
+  {
+    "alias": "alibi8",
+    "source": "graphics/locale_en/alibi/alibi8.png",
+    "style": "alibi",
+    "cleared": 8
+  },
+  {
+    "alias": "alibi9",
+    "source": "graphics/locale_en/alibi/alibi9.png",
+    "style": "alibi",
+    "cleared": 9
+  },
+  {
+    "alias": "alibi10",
+    "source": "graphics/locale_en/alibi/alibi10.png",
+    "style": "alibi",
+    "cleared": 10
+  },
+  {
+    "alias": "alibi11",
+    "source": "graphics/locale_en/alibi/alibi11.png",
+    "style": "alibi",
+    "cleared": 11
+  },
+  {
+    "alias": "alibi12",
+    "source": "graphics/locale_en/alibi/alibi12.png",
+    "style": "alibi",
+    "cleared": 12
+  },
+  {
+    "alias": "alibi13",
+    "source": "graphics/locale_en/alibi/alibi13.png",
+    "style": "alibi",
+    "cleared": 13
+  },
+  {
+    "alias": "end_6a",
+    "source": "graphics\\locale_en\\end_6a.png",
+    "style": "credits-roll",
+    "episode": 6
+  },
+  {
+    "alias": "end_6b",
+    "source": "graphics\\locale_en\\end_6b.png",
+    "style": "credits-production",
+    "episode": 6
+  },
+  {
+    "alias": "end_7a",
+    "source": "graphics/locale_en/end_7a.png",
+    "style": "credits-roll",
+    "episode": 7
+  },
+  {
+    "alias": "end_7c",
+    "source": "graphics/locale_en/end_7c.png",
+    "style": "credits-production",
+    "episode": 7
+  },
+  {
+    "alias": "story_list1",
+    "source": "graphics/locale_en/story/story_list1.png",
+    "style": "story-index",
+    "body": [
+      "الفصل الأوّل – حياةٌ جديدة"
+    ]
+  },
+  {
+    "alias": "story_list2",
+    "source": "graphics/locale_en/story/story_list2.png",
+    "style": "story-index",
+    "body": [
+      "الفصل الأوّل – حياةٌ جديدة",
+      "الفصل الثاني – الصديق الأوّل"
+    ]
+  },
+  {
+    "alias": "story_list3",
+    "source": "graphics/locale_en/story/story_list3.png",
+    "style": "story-index",
+    "body": [
+      "الفصل الأوّل – حياةٌ جديدة",
+      "الفصل الثاني – الصديق الأوّل",
+      "الفصل الثالث – أيّامٌ من الوجد"
+    ]
+  },
+  {
+    "alias": "story_list4",
+    "source": "graphics/locale_en/story/story_list4.png",
+    "style": "story-index",
+    "body": [
+      "الفصل الأوّل – حياةٌ جديدة",
+      "الفصل الثاني – الصديق الأوّل",
+      "الفصل الثالث – أيّامٌ من الوجد",
+      "الفصل الرابع – أيّامٌ جديدة"
+    ]
+  },
+  {
+    "alias": "story_list5",
+    "source": "graphics/locale_en/story/story_list5.png",
+    "style": "story-index",
+    "body": [
+      "الفصل الأوّل – حياةٌ جديدة",
+      "الفصل الثاني – الصديق الأوّل",
+      "الفصل الثالث – أيّامٌ من الوجد",
+      "الفصل الرابع – أيّامٌ جديدة",
+      "الفصل الخامس – عنصرٌ جديد"
+    ]
+  },
+  {
+    "alias": "story_list6",
+    "source": "graphics/locale_en/story/story_list6.png",
+    "style": "story-index",
+    "body": [
+      "الفصل الأوّل – حياةٌ جديدة",
+      "الفصل الثاني – الصديق الأوّل",
+      "الفصل الثالث – أيّامٌ من الوجد",
+      "الفصل الرابع – أيّامٌ جديدة",
+      "الفصل الخامس – عنصرٌ جديد",
+      "الفصل السادس – أيّام المحنة"
+    ]
+  },
+  {
+    "alias": "story_list7",
+    "source": "graphics/locale_en/story/story_list7.png",
+    "style": "story-index",
+    "body": [
+      "الفصل الأوّل – حياةٌ جديدة",
+      "الفصل الثاني – الصديق الأوّل",
+      "الفصل الثالث – أيّامٌ من الوجد",
+      "الفصل الرابع – أيّامٌ جديدة",
+      "الفصل الخامس – عنصرٌ جديد",
+      "الفصل السادس – أيّام المحنة",
+      "الفصل السابع – برعم الحبّ، جذر الحبّ"
+    ]
+  },
+  {
+    "alias": "story_list8",
+    "source": "graphics/locale_en/story/story_list8.png",
+    "style": "story-index",
+    "body": [
+      "الفصل الأوّل – حياةٌ جديدة",
+      "الفصل الثاني – الصديق الأوّل",
+      "الفصل الثالث – أيّامٌ من الوجد",
+      "الفصل الرابع – أيّامٌ جديدة",
+      "الفصل الخامس – عنصرٌ جديد",
+      "الفصل السادس – أيّام المحنة",
+      "الفصل السابع – برعم الحبّ، جذر الحبّ",
+      "الفصل الثامن – الرحلة إلى الأرض الذهبية"
+    ]
+  },
+  {
+    "alias": "story_list9",
+    "source": "graphics/locale_en/story/story_list9.png",
+    "style": "story-index",
+    "body": [
+      "الفصل الأوّل – حياةٌ جديدة",
+      "الفصل الثاني – الصديق الأوّل",
+      "الفصل الثالث – أيّامٌ من الوجد",
+      "الفصل الرابع – أيّامٌ جديدة",
+      "الفصل الخامس – عنصرٌ جديد",
+      "الفصل السادس – أيّام المحنة",
+      "الفصل السابع – برعم الحبّ، جذر الحبّ",
+      "الفصل الثامن – الرحلة إلى الأرض الذهبية",
+      "الفصل التاسع – يوم عادت الساحرة إلى الحياة"
+    ]
+  },
+  {
+    "alias": "text008",
+    "source": "graphics/locale_en/text008.png",
+    "style": "notice",
+    "body": [
+      "نغتنم هذه الفرصة لتذكير اللاعبين بأنّ امتلاك",
+      "نسختَي أومينيكو على بلايستيشن 3 والحاسوب",
+      "شرطٌ للعب هذه اللعبة.",
+      "",
+      "نأمل أن تستمتعوا بتجربة جديدة مع تتمّة الحكاية،",
+      "ونتمنّى لكم رحلةً ممتعة عبر بحر الألغاز."
+    ]
+  },
+  {
+    "alias": "text13",
+    "source": "graphics/locale_en/text/text13.png",
+    "style": "station",
+    "body": [
+      "محطّة شيباي  (石牌)",
+      "(اسمها القديم: محطّة تشيليآن  唭里岸)"
+    ]
+  },
+  {
+    "alias": "hibun",
+    "source": "graphics/locale_en/hibun.png",
+    "style": "epitaph",
+    "body": [
+      "أبصروا نهر الأسماك العذبة يجري عبر مسقط رأسي الأثير.",
+      "يا من تنشدون الأرض الذهبية، اتبعوا تياره بحثًا عن المفتاح.",
+      "وأنتم ساعون في مجراه، ستلوح قريةٌ في أفقكم.",
+      "في تلك القرية، ابحثوا عن الضفة التي يخبركم عنها الاثنان.",
+      "هناك يرقد مفتاح الأرض الذهبية.",
+      "من يحوز المفتاح لزامٌ عليه الترحال للأرض الذهبية عبر هذه القواعد.",
+      "عند الغسق الأول، ستةٌ يختارهم المفتاح، ضحّوا بهم كقربان.",
+      "عند الغسق الثاني، فليفرّق الباقون بين الاثنين الأقربين.",
+      "عند الغسق الثالث، فليمجّد الباقون اسمي الجليل.",
+      "عند الغسق الرابع، شقّ الرأس واقتل.",
+      "عند الغسق الخامس، شقّ الصدر واقتل.",
+      "عند الغسق السادس، شقّ البطن واقتل.",
+      "عند الغسق السابع، شقّ الركبة واقتل.",
+      "عند الغسق الثامن، شقّ الساق واقتل.",
+      "عند الغسق التاسع، ستُبعث الساحرة، ولن يظلّ من يعيش.",
+      "عند الغسق العاشر، ستنتهي الرحلة وستبلغون العاصمة حيث يقبع الذهب.",
+      "الساحرة ستمجّد الحكماء، وتمنح كنوزًا أربعة.",
+      "أحدها سيكون ذهب الأرض الذهبية كلّه.",
+      "أحدها سيكون بعث أرواح الموتى كلّهم.",
+      "أحدها سيكون حتى بعث الحبّ المفقود.",
+      "أحدها سيكون إرقاد الساحرة لأبد الدهر.",
+      "ارقدي بسلامٍ، يا أحبّ ساحرةٍ إلى قلبي، بياتريس."
+    ]
+  },
+  {
+    "alias": "mondai_1",
+    "source": "graphics/locale_en/mondai/mondai_1.png",
+    "style": "quiz",
+    "body": [
+      "كانت امرأةٌ تتأمّل سماء عيد الميلاد ليلًا، فقالت:",
+      "«سينقضي الليل في نهاية المطاف، ويأتي الصباح.",
+      "ألن يكون رائعًا لو أنّ عيد الميلاد حلّ من جديد،",
+      "بعد غروب الشمس وحلول الليل مرّةً أخرى؟»",
+      "",
+      "فقال الرجل الذي إلى جانبها: «حسنًا، سأحقّق حلمكِ.»",
+      "",
+      "أيمكن أن يحدث شيءٌ كهذا...؟"
+    ],
+    "choices": [
+      "ممكن",
+      "مستحيل"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_2",
+    "source": "graphics/locale_en/mondai/mondai_2.png",
+    "style": "quiz",
+    "body": [
+      "في أحد الأيّام، جرفت مياه نهرٍ تفّاحةً (Apple).",
+      "وفي اليوم التالي جرفت قرعةً عسليّةً (Butternut squash).",
+      "وفي اليوم التالي جرفت ملفوفةً (Cabbage).",
+      "وفي اليوم التالي جرفت خيارةً مخلّلةً بالشبت (Dill pickle).",
+      "وفي اليوم التالي جرفت باذنجانةً (Eggplant).",
+      "وفي اليوم التالي جرفت تينةً (Fig).",
+      "",
+      "ما الثمرة التي جرفها النهر في اليوم التالي...؟"
+    ],
+    "choices": [
+      "جريب فروت (Grapefruit)",
+      "بصل (Onion)",
+      "خسّ (Lettuce)"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_3",
+    "source": "graphics/locale_en/mondai/mondai_3.png",
+    "style": "quiz",
+    "body": [
+      "كان ثمّة مسافرٌ في مكانٍ ما.",
+      "",
+      "سار المسافر مسترشدًا ببوصَلته خمسة كيلومتراتٍ شمالًا.",
+      "ثمّ سار خمسة كيلومتراتٍ شرقًا.",
+      "ثمّ سار خمسة كيلومتراتٍ جنوبًا.",
+      "والعجيب أنّه وجد نفسه قد عاد إلى نقطة انطلاقه.",
+      "",
+      "ذلك المكان موجودٌ حقًّا. أيّ نوعٍ من الأماكن يكون...؟"
+    ],
+    "choices": [
+      "مكانٌ شديد الحرارة",
+      "مكانٌ شديد البرودة",
+      "يستحيل أن يكون موجودًا"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_4",
+    "source": "graphics/locale_en/mondai/mondai_4.png",
+    "style": "quiz",
+    "body": [
+      "كان لساحرةٍ منزلٌ فيه مطبخٌ سحريّ.",
+      "كانت الساحرة تعود إلى منزلها في الموعد نفسه كلّ يومٍ،",
+      "وكان المطبخ يقدّم لها عشاءً طازجًا لدى عودتها.",
+      "وفي أحد الأيّام اضطرّت إلى العمل حتّى وقتٍ متأخّرٍ جدًّا.",
+      "وحين عادت أخيرًا إلى منزلها، استقبلتها الأطعمة كلّها.",
+      "قال حساء الخضراوات: «مرحبًا بكِ يا ساحرتنا العظيمة، هذا حساؤكِ.»",
+      "وقال الخبز المقرمش: «مرحبًا بكِ. اغمسيني في الحساء وكُليني سريعًا.»",
+      "وقال النبيذ الأبيض: «مرحبًا بكِ. لا بدّ أنّكِ عطشى، فاشربيني حالًا.»",
+      "وقالت المثلّجات: «مرحبًا بكِ. إن أكلتِني زالت حرارة يومكِ.»",
+      "",
+      "أحدها يكذب. فأيّها يكون...؟"
+    ],
+    "choices": [
+      "الحساء",
+      "الخبز",
+      "النبيذ",
+      "المثلّجات"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_5",
+    "source": "graphics/locale_en/mondai/mondai_5.png",
+    "style": "quiz",
+    "body": [
+      "وقع الطاهي في مأزقٍ. لم يبقَ من العشاء سوى إعداد الحلوى،",
+      "ولم يكن لديه أيّ مكوّناتٍ سوى بقايا طبقٍ من سمك الإسقمريّ",
+      "كان يسمّيه «sabara».",
+      "",
+      "لكنّ فكرةً لمعت في ذهن الطاهي: بتبديل حرفٍ واحدٍ فحسب،",
+      "يمكنه أن يصنع «desert» رائعةً من تلك البقايا.",
+      "",
+      "ما الحرف الجديد الذي استخدمه؟"
+    ],
+    "choices": [
+      "m",
+      "t",
+      "h",
+      "e"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_6",
+    "source": "graphics/locale_en/mondai/mondai_6.png",
+    "style": "quiz",
+    "body": [
+      "الكلمة اليابانيّة «kyuukyuu» تعني «الطوارئ».",
+      "في اليابان، إن أضفتَ عددًا معيّنًا «؟؟؟» إلى «الطوارئ»،",
+      "حصلتَ على مركبةٍ ذات ضوءٍ أحمر ومّاض: سيّارة إسعافٍ.",
+      "وإن طرحتَ «؟؟؟» من 130، حصلتَ على مركبةٍ أخرى",
+      "ذات ضوءٍ أحمر ومّاض.",
+      "وفي الولايات المتّحدة، إن أضفتَ «؟؟؟» إلى «الطوارئ»،",
+      "حصلتَ على كلتا المركبتين، بشرط أن تقلب ترتيب الأرقام.",
+      "",
+      "ما العدد الذي يمثّله «؟؟؟»...؟",
+      "(تلميح: «kyuu» عددٌ باليابانيّة. يمكن لعمّتكِ إيفا مساعدتكِ.)"
+    ],
+    "choices": [
+      "5",
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_7",
+    "source": "graphics/locale_en/mondai/mondai_7.png",
+    "style": "quiz",
+    "body": [
+      "لدينا شمعةٌ مشتعلةٌ طولها 5 سم.",
+      "",
+      "صُنعت هذه الشمعة على نحوٍ يحترق معه نصف طولها المتبقّي",
+      "على مدى كلّ ساعةٍ.",
+      "في كلّ ساعةٍ يصير طول الشمعة نصف طولها السابق،",
+      "وحين يصبح طولها 1 سم أو أقلّ ينطفئ لهبها.",
+      "",
+      "بعد ثلاث ساعاتٍ كان اللهب قد انطفأ.",
+      "فكم كان طول الشمعة حينذاك؟"
+    ],
+    "choices": [
+      "0 ملم",
+      "نحو 3 ملم",
+      "نحو 6 ملم",
+      "نحو 8 ملم",
+      "نحو 10 ملم"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_8",
+    "source": "graphics/locale_en/mondai/mondai_8.png",
+    "style": "quiz",
+    "body": [
+      "أبيض أسود أبيض أسود أبيض ؟ أسود أبيض",
+      "أسود أبيض أسود أبيض.",
+      "ما الذي ينبغي أن يحلّ محلّ علامة الاستفهام؟"
+    ],
+    "choices": [
+      "أبيض",
+      "أسود",
+      "أحمر",
+      "رماديّ",
+      "فراغ"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_9",
+    "source": "graphics/locale_en/mondai/mondai_9.png",
+    "style": "quiz",
+    "body": [
+      "ثمّة ناطحة سحابٍ من أربعة عشر طابقًا، في كلّ طابقٍ شركةٌ واحدةٌ.",
+      "",
+      "تشغل الشركات الآتية الطوابق التالية:",
+      "شركة أوكامورا للأوراق الماليّة في الطابق الأوّل (first floor).",
+      "شركة إيوامورا العقاريّة في الطابق الثاني (second floor).",
+      "شركة تامورا للنقل في الطابق الرابع عشر (fourteenth floor).",
+      "",
+      "أعلم أنّ شركة موراكوشي للنشر تستأجر طابقًا في المبنى أيضًا،",
+      "فلا بدّ أنّها في طابقٍ ترتيبه بالإنجليزيّة ينتهي بـ th.",
+      "غير أنّ رئيس الشركة يصرّ على أنّ الأمر ليس كذلك.",
+      "",
+      "في أيّ طابقٍ توجد شركة موراكوشي للنشر؟"
+    ],
+    "choices": [
+      "1",
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_10",
+    "source": "graphics/locale_en/mondai/mondai_10.png",
+    "style": "quiz",
+    "body": [
+      "قرّر ملكٌ محبٌّ للعلم ذات مرّةٍ أن يوزّع الجوائز",
+      "على العلماء في بلاده.",
+      "",
+      "مَن فاز بجائزة النحاس حصل على 29 قطعةً ذهبيّةً.",
+      "ومَن فاز بجائزة الفضّة حصل على 47 قطعةً ذهبيّةً.",
+      "ومَن فاز بجائزة الذهب حصل على 79 قطعةً ذهبيّةً.",
+      "",
+      "فكم قطعةً ذهبيّةً حصل عليها مَن فاز بجائزة البلاتين؟"
+    ],
+    "choices": [
+      "30 قطعةً",
+      "57 قطعةً",
+      "78 قطعةً",
+      "91 قطعةً",
+      "112 قطعةً"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_11",
+    "source": "graphics/locale_en/mondai/mondai_11.png",
+    "style": "quiz",
+    "body": [
+      "W = شوكولاتة بيضاء (White chocolate)",
+      "A = بيتزا الأنشوفة (Anchovy pizza)",
+      "P = كاري الدجاج بالبيري بيري (Piri piri chicken curry)",
+      "I = قهوة سوداء (Black coffee)",
+      "؟ = عصير الليمون (Lemonade)",
+      "",
+      "أيّ حرفٍ تمثّله علامة الاستفهام؟"
+    ],
+    "choices": [
+      "A",
+      "O",
+      "P",
+      "I",
+      "W"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_12",
+    "source": "graphics/locale_en/mondai/mondai_12.png",
+    "style": "quiz",
+    "body": [
+      "روكينجيما على وشك الانفجار!",
+      "لم تبقَ سوى ساعةٍ واحدةٍ على الانفجار.",
+      "تستطيع روزا بلوغ كومة السبائك في غرفة كبار الضيوف تحت الأرض",
+      "في ثلاث دقائق.",
+      "غير أنّ السبائك ثقيلةٌ، فلا تستطيع إخراج سوى واحدةٍ في كلّ مرّةٍ،",
+      "ويستغرق حمل سبيكةٍ إلى سطح الأرض خمس دقائق.",
+      "",
+      "بدءًا من سطح الأرض، وبالذهاب والإياب بين السطح والغرفة تحت الأرض،",
+      "كم سبيكةً يمكن لروزا إخراجها من الغرفة؟"
+    ],
+    "choices": [
+      "4 سبائك",
+      "5 سبائك",
+      "6 سبائك",
+      "7 سبائك",
+      "8 سبائك"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_13",
+    "source": "graphics/locale_en/mondai/mondai_13.png",
+    "style": "quiz",
+    "body": [
+      "عليك استخدام قاربٍ يتّسع لراكبين لنقل كلّ شخصٍ إلى الضفّة الأخرى للنهر.",
+      "على الضفّة الأولى مزارعٌ وزوجته وراعٍ وخروفٌ وبقرةٌ ولحمٌ وخضراواتٌ.",
+      "(يشغل كلٌّ من هذه الأشياء واحدًا من موضعي الركّاب في القارب.)",
+      "",
+      "لا يستطيع التجديف بالقارب سوى المزارع أو زوجته أو الراعي.",
+      "إن اجتمعت الزوجة بالراعي في غياب المزارع، هربا معًا.",
+      "إن بقي الراعي مع اللحم في غياب المزارع وزوجته، أكله.",
+      "إن بقي الخروف قرب الخضراوات في غياب الراعي، أكلها.",
+      "إن بقيت البقرة قرب الخضراوات في غياب البشر جميعًا، أكلتها.",
+      "يَصعُب إنزال اللحم من القارب، فمتى أُنزل مرّةً تعذّر تحميله مجدّدًا.",
+      "الخضراوات تتضرّر بسهولةٍ، فلا يمكن نقلها بالقارب سوى مرّةً واحدةً.",
+      "",
+      "ما أقلّ عددٍ من الرحلات اللازمة لتحقيق الهدف...؟"
+    ],
+    "choices": [
+      "أقلّ من 10",
+      "من 10 إلى 14",
+      "من 15 إلى 19",
+      "من 20 إلى 24",
+      "عددٌ آخر"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_14",
+    "source": "graphics/locale_en/mondai/mondai_14.png",
+    "style": "quiz",
+    "body": [
+      "ثمّة ثلاث فتياتٍ.",
+      "",
+      "ميوكو: «أنا الأكبر سنًّا.»",
+      "ساتوكو: «ريكا ليست الأكبر سنًّا.»",
+      "ريكا: «ميوكو كاذبةٌ. نيبا.»",
+      "",
+      "لا تقول الحقيقة سوى الفتاة الأكبر سنًّا من الثلاث.",
+      "فمَن منهنّ الأكبر سنًّا...؟"
+    ],
+    "choices": [
+      "ميوكو",
+      "ساتوكو",
+      "ريكا"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_15",
+    "source": "graphics/locale_en/mondai/mondai_15.png",
+    "style": "quiz",
+    "body": [
+      "هذه المرّة ترتدي ميوكو وساتوكو وريكا أقنعةً.",
+      "لا تعرف أيّة واحدةٍ منهنّ هويّة الأخرى.",
+      "ستكتبن أقوالهنّ على ورقٍ، لكيلا يُعرَفن من أصواتهنّ.",
+      "",
+      "الفتاة على اليمين: «الفتاة في الوسط هي ميوكو.»",
+      "الفتاة في الوسط: «الفتاة على اليسار هي ميوكو.»",
+      "الفتاة على اليسار: «الفتاة على اليمين هي ساتوكو.»",
+      "",
+      "ميوكو تقول الحقيقة.",
+      "لكنّ ساتوكو وريكا لا تكذبان بالضرورة.",
+      "فمَن تكون الفتيات الثلاثُ، بالترتيب من اليسار إلى اليمين؟"
+    ],
+    "choices": [
+      "ريكا، ساتوكو، ميوكو",
+      "ريكا، ميوكو، ساتوكو",
+      "ساتوكو، ريكا، ميوكو",
+      "ساتوكو، ميوكو، ريكا",
+      "ميوكو، ريكا، ساتوكو",
+      "ميوكو، ساتوكو، ريكا"
+    ],
+    "oneColumn": false
+  },
+  {
+    "alias": "mondai_16",
+    "source": "graphics/locale_en/mondai/mondai_16.png",
+    "style": "quiz",
+    "body": [
+      "لدينا ثلاثة صناديقٍ: أحمر وأزرق وأخضر.",
+      "أحدها يحوي ميداليّةً، والآخران يحويان فخّين مرعبين.",
+      "",
+      "اخترتُ الصندوق الأحمر.",
+      "",
+      "عندها قالت جيسيكا: «أأنتِ واثقةٌ أنّكِ تريدين هذا؟",
+      "الصناديق التي تحوي الفخاخ مرعبةٌ حقًّا. سأفتح واحدًا لأريكِ.»",
+      "وفتحت الصندوق الأخضر وأرتني أنّه فخٌّ.",
+      "لم يتبقّ سوى الصندوقين الأحمر والأزرق.",
+      "«ألا تزالين تريدين فتح الصندوق الأحمر؟ أم تريدين تبديله؟»",
+      "",
+      "إذن أيّ الصندوقين أرجح احتمالًا في احتوائه على الميداليّة،",
+      "الأحمر أم الأزرق؟"
+    ],
+    "choices": [
+      "احتمال الصندوق الأحمر أعلى",
+      "الاحتمالان متساويان",
+      "احتمال الصندوق الأزرق أعلى"
+    ],
+    "oneColumn": true
+  },
+  {
+    "alias": "after_decades",
+    "source": "graphics/locale_en/after_decades.png",
+    "style": "date-short",
+    "body": [
+      "بعد عقودٍ من الزمن",
+      "数十年後の未来"
+    ]
+  },
+  {
+    "alias": "last1",
+    "source": "graphics/locale_en/last1.png",
+    "style": "dedication",
+    "body": [
+      "أهدي هذه الحكاية إلى ساحرتي الحبيبة، بياتريس."
+    ]
+  },
+  {
+    "alias": "last2",
+    "source": "graphics/locale_en/last2.png",
+    "style": "dedication-art",
+    "body": [
+      "أهدي هذه الحكاية إلى ساحرتي الحبيبة، بياتريس."
+    ]
+  },
+  {
+    "alias": "end_8a_t1",
+    "source": "graphics/locale_en/end_8a_t1.png",
+    "style": "ep8-narrative"
+  },
+  {
+    "alias": "end_8a_t2",
+    "source": "graphics/locale_en/end_8a_t2.png",
+    "style": "ep8-narrative"
+  },
+  {
+    "alias": "end_8b",
+    "source": "graphics/locale_en/end_8b.png",
+    "style": "credits-roll",
+    "episode": 8
+  },
+  {
+    "alias": "end_8c",
+    "source": "graphics/locale_en/end_8c.png",
+    "style": "ep8-production",
+    "episode": 8
+  }
+]

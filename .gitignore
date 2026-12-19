@@ -1,0 +1,27 @@
+# Generated and original game content
+/localization/build/
+/localization/extracted/
+/localization/reports/
+/localization/reference-script.txt
+/localization/en.file.before-episode-5
+/localization/ons.cfg.before-episode-5
+/localization/*.zip
+# Game files (do not copy the game into this repository)
+/backgrounds/
+/graphics/
+/sprites/
+/fonts/
+/sound/
+/video/
+/dlls/
+/legacy/
+/rtl-layout-preview/
+*.file
+*.exe
+*.dll
+*.lnk
+*.cfg
+*.hash
+*.log
+*.zip
+node_modules/
