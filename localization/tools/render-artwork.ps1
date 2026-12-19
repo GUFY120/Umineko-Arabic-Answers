@@ -1,10 +1,11 @@
-param([string[]]$Alias)
+﻿param([string[]]$Alias,[string]$AliasList)
+if ($AliasList) { if ($Alias) { throw 'Specify Alias or AliasList, not both.' }; $Alias=$AliasList.Split(',') }
 
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 
 $localization = Split-Path $PSScriptRoot -Parent
-$root = Split-Path $localization -Parent
+$root = if ($env:UMINEKO_GAME_ROOT) { [IO.Path]::GetFullPath($env:UMINEKO_GAME_ROOT) } else { Split-Path $localization -Parent }
 $target = Join-Path $localization 'build\artwork'
 [void][IO.Directory]::CreateDirectory($target)
 $cards = Get-Content -LiteralPath (Join-Path $localization 'artwork-text.json') -Raw -Encoding utf8 | ConvertFrom-Json
@@ -133,7 +134,7 @@ function Restore-Episode7CreditRoll($image, $english, $episode = 7) {
                         $stop = [Math]::Min($opened[$i].Height,$wanted+$height*$scale)
                         if ($stop -le $start) {
                             $alternates[$i] = [byte[]]::new($height*$original.Stride)
-                            [Array]::Fill[byte]($alternates[$i],255)
+                            [RestoreCreditsBackground]::FillBytes($alternates[$i],[byte]255)
                         } else {
                             $rect=[Drawing.Rectangle]::new(0,$start,$image.Width,$stop-$start)
                             $band=$opened[$i].Clone($rect,$fmt)

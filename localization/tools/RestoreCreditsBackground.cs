@@ -2,6 +2,11 @@ using System;
 
 public static class RestoreCreditsBackground
 {
+    public static void FillBytes(byte[] buffer, byte value)
+    {
+        for (int i = 0; i < buffer.Length; i++) buffer[i] = value;
+    }
+
     public static void RestoreTextRegion(byte[] image, byte[] alternate, int width, int height, int stride,
         int left, int top, int right, int bottom, int radius, bool darkInk)
     {

@@ -25,3 +25,7 @@
 *.log
 *.zip
 node_modules/
+# Isolated installer outputs and backups
+/um-arabic-answers/
+/um-answers-install-*.tmp
+/um-answers-rollback-*.tmp

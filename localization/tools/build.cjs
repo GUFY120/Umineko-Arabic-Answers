@@ -4,10 +4,15 @@ const crypto = require('node:crypto');
 const { decode, encode } = require('./script-codec.cjs');
 const { createDialogueWrapper } = require('./dialogue-wrap.cjs');
 const { canonicalize } = require('./normalize-terminology.cjs');
-const root = path.resolve(__dirname, '../..');
-const base = path.join(root, 'localization');
+const root = process.env.UMINEKO_GAME_ROOT ? path.resolve(process.env.UMINEKO_GAME_ROOT) : path.resolve(__dirname, '../..');
+const base = path.resolve(__dirname, '..');
+const artworkDirectory = process.env.UMINEKO_ARTWORK_DIRECTORY || 'localization/build/artwork';
+if (artworkDirectory !== 'localization/build/artwork' && !/^um-arabic-answers\/v-[0-9a-f]{12}\/artwork$/.test(artworkDirectory)) {
+  throw Error('Invalid isolated artwork directory');
+}
 const backup = path.join(base, 'en.file.before-episode-5');
 const original = fs.readFileSync(fs.existsSync(backup) ? backup : path.join(root, 'en.file'));
+if (crypto.createHash('sha256').update(original).digest('hex') !== 'f0f405c7917ab45ff99896e2f7a2f853e3ca51d7f817b9b00eecf900af118ad9') throw Error('Unsupported Questions Arc source; no game files changed.');
 const reference = fs.readFileSync(path.join(base, 'reference-script.txt'));
 if (!decode(original).equals(reference)) throw Error('Game script changed after extraction. Reconcile before building.');
 const source = reference.toString('utf8');
@@ -386,7 +391,7 @@ for (const { alias, source: image } of assets) {
   if (!/^\w+$/.test(alias) || assetAliases.has(alias)) throw Error(`Invalid or duplicate artwork alias: ${alias}`);
   assetAliases.add(alias);
   const oldPath = image.replaceAll('/', '\\');
-  const newPath = `localization\\build\\artwork\\${alias}.png`;
+  const newPath = artworkDirectory.replaceAll('/', '\\') + '\\' + alias + '.png';
   const oldBytes = fs.readFileSync(path.join(root, image));
   const newBytes = fs.readFileSync(path.join(out, 'artwork', `${alias}.png`));
   if (!oldBytes.subarray(0, 8).equals(newBytes.subarray(0, 8)) ||
