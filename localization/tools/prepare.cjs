@@ -2,11 +2,12 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const { decode } = require('./script-codec.cjs');
+const { inspectSource } = require('./compatibility.cjs');
 const root = process.env.UMINEKO_GAME_ROOT ? path.resolve(process.env.UMINEKO_GAME_ROOT) : path.resolve(__dirname, '../..');
 const dir = path.resolve(__dirname, '..');
 const backup = path.join(dir, 'en.file.before-episode-5');
 const input = fs.readFileSync(fs.existsSync(backup) ? backup : path.join(root, 'en.file'));
-if (crypto.createHash('sha256').update(input).digest('hex') !== 'f0f405c7917ab45ff99896e2f7a2f853e3ca51d7f817b9b00eecf900af118ad9') throw Error('Unsupported Questions Arc source; no game files changed.');
+const compatibility = inspectSource(input);
 const source = decode(input).toString('utf8');
 const lines = source.split('\n');
 const arabic = /[\u0600-\u06ff\ufb50-\ufeff]/;
@@ -37,7 +38,7 @@ for (let index = 0; index < lines.length; index++) {
 const summary = stories.map((entries, i) => {
   const counts = new Map();
   for (const entry of entries) counts.set(entry.id, (counts.get(entry.id) ?? 0) + 1);
-  for (const entry of entries) if (counts.get(entry.id) > 1) entry.id += `@${entry.line}`;
+  for (const entry of entries) if (counts.get(entry.id) > 1) entry.id = i >= 4 ? (compatibility.duplicateKeys[entry.line] ?? (() => { throw Error("Unmapped duplicate Answers label "+entry.id); })()) : `${entry.id}@${entry.line}`;
   fs.writeFileSync(path.join(dir, 'extracted', `ep${String(i + 1).padStart(2, '0')}.jsonl`), entries.map(x => JSON.stringify(x)).join('\n') + '\n');
   const text = entries.map(x => x.text.join(' ')).join(' ');
   return { episode: i + 1, firstLine: starts[i] + 1, endLine: i < 7 ? starts[i + 1] : storyEnd, dialogueBlocks: entries.length, arabicBlocks: entries.filter(x => x.arabic).length, approximateWords: text.replace(/\{[^{}]*\}/g, ' ').split(/\s+/).filter(Boolean).length };

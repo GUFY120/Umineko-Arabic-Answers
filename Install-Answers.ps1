@@ -65,10 +65,12 @@ try {
     Assert-Closed
     $state=Join-Path $root 'um-arabic-answers'
     Assert-PlainDirectory $state
-    $original=Join-Path $state 'questions-en.file'
+    $legacyStateOriginal=Join-Path $state 'questions-en.file'
     $legacyOriginal=Join-Path $root 'localization\en.file.before-episode-5'
+    $backupDir=Join-Path $state 'originals'
+    Assert-PlainDirectory $backupDir
     $currentHash=Hash $installed
-    $baseHash=$manifest.questionScriptSha256
+    $referenceHash=$manifest.questionScriptSha256
     $prior=$null
     $priorDirectory=$null
     if (Test-Path -LiteralPath $state -PathType Container) {
@@ -78,20 +80,28 @@ try {
             if (!(Test-Path -LiteralPath $record -PathType Leaf)) {continue}
             try {
                 $entry=Get-Content -LiteralPath $record -Raw -Encoding UTF8 | ConvertFrom-Json
-                if ($entry.sourceSha256 -eq $baseHash -and $entry.candidateSha256 -eq $currentHash) {
+                if ($entry.sourceSha256 -match '^[a-f0-9]{64}$' -and $entry.sourceSha256 -ne $currentHash -and $entry.candidateSha256 -eq $currentHash) {
                     $prior=$entry; $priorDirectory=$v.FullName; break
                 }
             } catch { continue }
         }
     }
-    if ($currentHash -ne $baseHash -and $currentHash -notin $manifest.legacyAnswerScriptSha256 -and !$prior) {
-        throw ('This en.file is not a supported Questions/Answers Arc version. No files were changed. Installed SHA-256: '+$currentHash)
+    $legacy=$currentHash -in $manifest.legacyAnswerScriptSha256
+    $baseHash=if($prior){$prior.sourceSha256}elseif($legacy){$referenceHash}else{$currentHash}
+    $original=Join-Path $backupDir ($baseHash+'.file')
+    $baseFile=$installed
+    if($prior -or $legacy) {
+        $baseFile=$null
+        foreach($candidateBackup in @($original,$legacyStateOriginal,$legacyOriginal)){
+            if((Test-Path -LiteralPath $candidateBackup -PathType Leaf) -and (Hash $candidateBackup) -eq $baseHash){
+                $baseFile=$candidateBackup;break
+            }
+        }
+        if(!$baseFile){throw 'Cannot locate the exact original Questions Arc backup. No files changed.'}
     }
-    if (Test-Path -LiteralPath $original) { Assert-SameHash $original $baseHash }
-    $baseFile=if ($currentHash -eq $baseHash) { $installed } elseif (Test-Path -LiteralPath $original -PathType Leaf) { $original } else { $legacyOriginal }
     Assert-SameHash $baseFile $baseHash
     if ($Action -eq 'Restore') {
-        if ($currentHash -eq $baseHash) { Write-Host 'Questions Arc is already restored.'; exit 0 }
+        if (!$prior -and !$legacy) { Write-Host 'No recognized Answers Arc installation is active; nothing changed.'; exit 0 }
         if ($CheckOnly) { Write-Host 'Restore compatibility check passed.'; exit 0 }
         [void][IO.Directory]::CreateDirectory($state)
         $rollbackBackup=Join-Path $state ('before-restore-'+[Guid]::NewGuid().ToString('N')+'.file')
@@ -99,23 +109,48 @@ try {
         Write-Host 'Questions Arc restored. Save files and all original assets are unchanged.'
         exit 0
     }
-    Write-Host 'Checking game compatibility...'
-    foreach($asset in $manifest.assets) { Assert-SameHash (Join-Path $root $asset.path) $asset.sha256 }
     $node=(Get-Command node.exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1)
     if (!$node) { throw 'Node.js 18 or later is required. Install it from https://nodejs.org/ and reopen the installer.' }
     $nodeVersion=& $node.Source --version
     if ($LASTEXITCODE -ne 0 -or $nodeVersion -notmatch '^v(\d+)\.' -or [int]$Matches[1] -lt 18) { throw 'Node.js 18 or later is required.' }
+    Write-Host 'Checking script structure and game compatibility...'
+    $validation=& $node.Source (Join-Path $sourcePackage 'tools\compatibility.cjs') $baseFile
+    if ($LASTEXITCODE -ne 0) { throw 'Unsupported script structure. No game files changed.' }
+    $compatible=$validation | ConvertFrom-Json
+    if ($compatible.sourceSha256 -ne $baseHash) {throw 'Source validation hash differs.'}
+    Write-Host "Compatibility mode: $($compatible.mode)"
+    $assetVariant=$false
+    foreach($asset in $manifest.assets){
+        $assetPath=Join-Path $root $asset.path
+        if(!(Test-Path -LiteralPath $assetPath -PathType Leaf)){throw "Missing required file: $assetPath"}
+        if((Hash $assetPath) -eq $asset.sha256){continue}
+        if(!$asset.alternateReference){throw "Incompatible engine, font or Answers image: $assetPath"}
+        # Some Questions translations repaint reference artwork. Only its
+        # dimensions are needed; never overwrite it. Re-render instead of using
+        # cached images produced from a different reference.
+        $stream=[IO.File]::OpenRead($assetPath)
+        try {
+            $header=[byte[]]::new(24)
+            if($stream.Read($header,0,24) -ne 24){throw "Invalid PNG: $assetPath"}
+            if(([BitConverter]::ToString($header[0..7])) -ne '89-50-4E-47-0D-0A-1A-0A'){throw "Invalid PNG: $assetPath"}
+            $width=[BitConverter]::ToUInt32([byte[]]@($header[19],$header[18],$header[17],$header[16]),0)
+            $height=[BitConverter]::ToUInt32([byte[]]@($header[23],$header[22],$header[21],$header[20]),0)
+            if($width -ne $asset.width -or $height -ne $asset.height){throw "Different reference image dimensions: $assetPath"}
+        } finally {$stream.Dispose()}
+        $assetVariant=$true
+        Write-Host "Different compatible-sized Questions reference: $($asset.path)"
+    }
     Add-Type -AssemblyName System.Drawing
     $fontFamilies=([Drawing.Text.InstalledFontCollection]::new()).Families
     if (!($fontFamilies | Where-Object Name -eq 'Arabic Typesetting')) { throw 'Required Windows font Arabic Typesetting is missing. Install/enable the font before running setup.' }
     if ($CheckOnly) { Write-Host 'Compatibility check passed. No game files changed.'; exit 0 }
     $packageFiles=@(Get-ChildItem -LiteralPath (Join-Path $sourcePackage 'tools') -File | Where-Object Extension -in @('.cjs','.cs','.ps1'))+
         @(Get-ChildItem -LiteralPath (Join-Path $sourcePackage 'translations') -File -Filter '*.json')+
-        @(Get-ChildItem -LiteralPath $sourcePackage -File | Where-Object Name -match '^(artwork-text|ep0[5-8]-.+)\.json$')
+        @(Get-ChildItem -LiteralPath $sourcePackage -File | Where-Object Name -match '^(artwork-text|portable-compatibility|ep0[5-8]-.+)\.json$')
     $packageHashInput=($packageFiles|Sort-Object FullName|ForEach-Object { $_.FullName.Substring($sourcePackage.Length+1).Replace('\','/')+':'+(Hash $_.FullName) }) -join "`n"
     $hashAlgorithm=[Security.Cryptography.SHA256]::Create()
     try { $packageHash=([BitConverter]::ToString($hashAlgorithm.ComputeHash([Text.Encoding]::UTF8.GetBytes($packageHashInput)))).Replace('-','').ToLowerInvariant() } finally { $hashAlgorithm.Dispose() }
-    if ($prior -and $prior.packageSha256 -eq $packageHash) {
+    if ($prior -and !$assetVariant -and $prior.packageSha256 -eq $packageHash) {
         $intact=$true
         try {
             if (@($prior.artwork).Count -ne $manifest.expectedArtwork) { throw 'Artwork record count mismatch' }
@@ -127,6 +162,8 @@ try {
     $drive=[IO.DriveInfo]::new([IO.Path]::GetPathRoot($root))
     if ($drive.AvailableFreeSpace -lt 1GB) { throw 'At least 1 GB of free disk space is required for rebuilding the artwork.' }
     [void][IO.Directory]::CreateDirectory($state)
+    [void][IO.Directory]::CreateDirectory($backupDir)
+    if (Test-Path -LiteralPath $original) { Assert-SameHash $original $baseHash }
     if (!(Test-Path -LiteralPath $original)) {
         Copy-Item -LiteralPath $baseFile -Destination $original
         Assert-SameHash $original $baseHash
@@ -152,7 +189,7 @@ try {
         # If a previous build already contains the exact final artwork, reuse
         # it only when every source input and all 191 generated images match.
         $cache=Join-Path $root 'localization\build\artwork'
-        $reuse=$true
+        $reuse=!$assetVariant
         try {
             if (@($manifest.verifiedArtwork).Count -ne $manifest.expectedArtwork) {throw 'Cache record count differs'}
             foreach($a in $manifest.verifiedArtworkInputs){Assert-SameHash (Join-Path $localization $a.path) $a.sha256}

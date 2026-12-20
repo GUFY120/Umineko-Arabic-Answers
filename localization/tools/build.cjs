@@ -2,6 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const { decode, encode } = require('./script-codec.cjs');
+const { inspectSource } = require('./compatibility.cjs');
 const { createDialogueWrapper } = require('./dialogue-wrap.cjs');
 const { canonicalize } = require('./normalize-terminology.cjs');
 const root = process.env.UMINEKO_GAME_ROOT ? path.resolve(process.env.UMINEKO_GAME_ROOT) : path.resolve(__dirname, '../..');
@@ -12,7 +13,8 @@ if (artworkDirectory !== 'localization/build/artwork' && !/^um-arabic-answers\/v
 }
 const backup = path.join(base, 'en.file.before-episode-5');
 const original = fs.readFileSync(fs.existsSync(backup) ? backup : path.join(root, 'en.file'));
-if (crypto.createHash('sha256').update(original).digest('hex') !== 'f0f405c7917ab45ff99896e2f7a2f853e3ca51d7f817b9b00eecf900af118ad9') throw Error('Unsupported Questions Arc source; no game files changed.');
+const compatibility = inspectSource(original);
+const preserveQuestions = compatibility.mode === 'preserve-questions';
 const reference = fs.readFileSync(path.join(base, 'reference-script.txt'));
 if (!decode(original).equals(reference)) throw Error('Game script changed after extraction. Reconcile before building.');
 const source = reference.toString('utf8');
@@ -104,7 +106,8 @@ for (let index = 0; index < lines.length; index++) {
     if (!/^d\d+$/.test(label)) scene = label;
   }
   if (!/^d2?\s/.test(lines[index])) continue;
-  const translationKey = translations[`${label}@${index + 1}`] ? `${label}@${index + 1}` : label;
+  if (preserveQuestions && (index < compatibility.starts[4] || index >= compatibility.end)) continue;
+  const translationKey = compatibility.duplicateKeys[index+1] ?? label;
   if (!translations[translationKey]) {
     // The existing Questions text is already shaped. Only change its ruby
     // markup when the containing segment is explicitly right-to-left.
@@ -147,6 +150,7 @@ for (const id of Object.keys(translations)) if (!used.has(id)) throw Error(`Unma
 const wrapDialogue = createDialogueWrapper(path.join(root, 'fonts'));
 const dialogueWraps = [];
 for (let index = 0; index < lines.length; index++) {
+  if (preserveQuestions && (index < compatibility.starts[4] || index >= compatibility.end)) continue;
   const line = lines[index];
   if (!/^d2?\s/u.test(line) || !line.includes('{a:r:}')) continue;
   const wrapped = wrapDialogue(line);
@@ -219,7 +223,7 @@ const speakerNames = {
   name_dla:'ديلانور',
   name_ger:'غيرترود'
 };
-for (const [alias, name] of Object.entries(speakerNames)) {
+for (const [alias, name] of (preserveQuestions ? [] : Object.entries(speakerNames))) {
   const index=aliasLine(alias);
   if (!/^stralias [^,]+,"\{f:5:[^{}]+\}"$/u.test(lines[index])) throw Error('Unexpected speaker alias '+alias);
   const before=lines[index];
@@ -242,8 +246,14 @@ function wrapArabic(paragraph, width) {
   return rows.map(visualArabic).join('{n}');
 }
 for (const suffix of encyclopedia.reuse) {
-  const earlier = lines[aliasLine(`chars_4_${suffix}`)];
-  setInterfaceAlias(`chars_5_${suffix}`, canonicalizeInherited(earlier.slice(earlier.indexOf('`') + 1).replace(/"+$/u, '')));
+  const alias = `chars_5_${suffix}`;
+  if (preserveQuestions) {
+    const earlier = lines[aliasLine(`chars_4_${suffix}`)];
+    setInterfaceAlias(alias, earlier.slice(earlier.indexOf('`') + 1).replace(/"+$/u, ''));
+  } else {
+    const earlier = lines[aliasLine(`chars_4_${suffix}`)];
+    setInterfaceAlias(alias, canonicalizeInherited(earlier.slice(earlier.indexOf('`') + 1).replace(/"+$/u, '')));
+  }
 }
 function renderCharacter(alias, [name, ...paragraphs]) {
   const japanese = lines[aliasLine(alias)].match(/\{p:4:([^{}]+)\}\)/u)?.[1];
@@ -341,12 +351,13 @@ const episode8BonusLabels = {
   "Would you like to enjoy the Chiru trailer?": "أتودّ مشاهدة العرض الدعائيّ لأرك الأجوبة؟"
 };
 const changedEpisode8BonusLabels = [];
-for (let i = 456849; i < 542898; i++) {
+for (let i = compatibility.starts[7]; i < compatibility.end; i++) {
   if (!lines[i].includes('\":s;') || /^d2? /u.test(lines[i])) continue;
   const before = lines[i];
   for (const [english, arabic] of Object.entries(episode8BonusLabels)) if (lines[i].includes(english)) lines[i] = lines[i].replace(english, visualArabic(arabic));
   if (lines[i] !== before) changedEpisode8BonusLabels.push(i + 1);
 }
+if (changedEpisode8BonusLabels.length !== compatibility.bonusCount) throw Error('Unexpected Episode 8 bonus text count');
 const episodeHeadings = {
   5: 'الحلقة الخامسة. نهاية الساحرة الذهبيّة.',
   6: 'الحلقة السادسة. فجر الساحرة الذهبيّة.',
@@ -378,7 +389,7 @@ const quoteRepairs = [
   { alias: 'grim_3_1_1', quoteCount: 4, replacements: ['«', '»'] },
   { alias: 'chars_4_2_wal_1', quoteCount: 3, replacements: [''] }
 ];
-const compatibilityChanges = quoteRepairs.map(({ alias, quoteCount, replacements }) => {
+const compatibilityChanges = (preserveQuestions ? [] : quoteRepairs).map(({ alias, quoteCount, replacements }) => {
   const index = aliasLine(alias);
   const parts = lines[index].split('"');
   if (parts.length !== quoteCount + 1) throw Error(`Unexpected quotation syntax in ${alias}`);
@@ -404,6 +415,14 @@ for (const { alias, source: image } of assets) {
   lines[index] = lines[index].replace(oldPath, newPath);
   changedAssets.push({ alias, line: index + 1, from: oldPath, to: newPath });
 }
+if (preserveQuestions) {
+  for (let i = compatibility.starts[0]; i < compatibility.starts[4]; i++)
+    if (lines[i] !== sourceLines[i]) throw Error('Questions Arc changed at line '+(i+1));
+  const allowed = new Set([...changedAssets,...changedEncyclopedia].map(x=>x.line-1));
+  for (let i=0;i<lines.length;i++)
+    if ((i<compatibility.starts[4] || i>=compatibility.end) && lines[i]!==sourceLines[i] && !allowed.has(i))
+      throw Error('Unexpected modification outside Answers Arc at '+(i+1));
+}
 const rebuilt = Buffer.from(lines.join('\n'), 'utf8');
 const candidate = encode(rebuilt, original);
 if (!decode(candidate).equals(rebuilt)) throw Error('Encoded candidate failed round-trip');
@@ -420,6 +439,7 @@ const missingEpisode7 = episode7Input.filter(({ id }) => !used.has(id));
 const episode8Input = fs.readFileSync(path.join(base, 'extracted', 'ep08.jsonl'), 'utf8').trimEnd().split('\n').map(row => JSON.parse(row));
 const missingEpisode8 = episode8Input.filter(({ id }) => !used.has(id));
 const report = {
+  compatibilityMode: compatibility.mode,
   episode8BonusLabels: changedEpisode8BonusLabels.length,
   speakerNameChanges,
   status: missingEpisode5.length ? 'partial-episode-5' : 'episode-5-text-complete',
