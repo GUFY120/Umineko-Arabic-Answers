@@ -1,6 +1,6 @@
 param(
     [Parameter(Position=0)][string]$GameDirectory,
-    [ValidateSet('Install','Restore')][string]$Action='Install',
+    [ValidateSet('Install','Remove','Restore')][string]$Action='Install',
     [switch]$CheckOnly
 )
 $ErrorActionPreference='Stop'
@@ -100,13 +100,13 @@ try {
         if(!$baseFile){throw 'Cannot locate the exact original Questions Arc backup. No files changed.'}
     }
     Assert-SameHash $baseFile $baseHash
-    if ($Action -eq 'Restore') {
+    if ($Action -in @('Remove','Restore')) {
         if (!$prior -and !$legacy) { Write-Host 'No recognized Answers Arc installation is active; nothing changed.'; exit 0 }
-        if ($CheckOnly) { Write-Host 'Restore compatibility check passed.'; exit 0 }
+        if ($CheckOnly) { Write-Host 'Removal compatibility check passed.'; exit 0 }
         [void][IO.Directory]::CreateDirectory($state)
         $rollbackBackup=Join-Path $state ('before-restore-'+[Guid]::NewGuid().ToString('N')+'.file')
         Replace-Script $baseFile $baseHash $rollbackBackup
-        Write-Host 'Questions Arc restored. Save files and all original assets are unchanged.'
+        Write-Host 'SUCCESS: Answers Arc removed. Original pre-install script verified; save files and all original assets are unchanged.'
         exit 0
     }
     $node=(Get-Command node.exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1)
@@ -237,7 +237,8 @@ try {
         $env:UMINEKO_ARTWORK_DIRECTORY=$previousArt
     }
     $report=Get-Content -LiteralPath (Join-Path $localization 'reports\build.json') -Raw -Encoding UTF8 | ConvertFrom-Json
-    if (!$report.roundTripVerified -or $report.sourceSha256 -ne $baseHash -or $report.translatedBlocks -ne 34016 -or $report.translatedArtwork -ne $manifest.expectedArtwork) { throw 'Build verification failed.' }
+    if (!$report.roundTripVerified -or !$report.questionsStoryVerified -or $report.sourceSha256 -ne $baseHash -or $report.translatedBlocks -ne 34016 -or (($report.translatedArtwork + @($report.preservedSharedArtwork).Count) -ne $manifest.expectedArtwork)) { throw 'Build verification failed.' }
+    if (@($report.preservedSharedArtwork).Count -gt 0) { Write-Host ('Shared Questions artwork preserved: '+@($report.preservedSharedArtwork).Count) }
     for($ep=5;$ep -le 8;$ep++){
         $blocks=$report.("episode${ep}Blocks")
         $missing=$report.("missingEpisode${ep}Blocks")
@@ -261,7 +262,7 @@ try {
     Write-Host 'SUCCESS: Episodes 5-8 installed. Questions Arc and save files retained.'
     Write-Host "Game folder: $root"
     Write-Host "Original Questions script backup: $original"
-    Write-Host 'Use Restore-Questions.cmd to restore the exact original Questions Arc script.'
+    Write-Host 'Use Remove-Answers.cmd to remove only the Answers Arc patch.'
     # Keep the isolated build workspace for diagnosis; it has no live game references.
     exit 0
 } catch {
