@@ -14,7 +14,7 @@ if (artworkDirectory !== 'localization/build/artwork' && !/^um-arabic-answers\/v
 const backup = path.join(base, 'en.file.before-episode-5');
 const original = fs.readFileSync(fs.existsSync(backup) ? backup : path.join(root, 'en.file'));
 const compatibility = inspectSource(original);
-const preserveQuestions = compatibility.mode === 'preserve-questions';
+// Both supported compatibility modes must preserve the installed Questions Arc.
 const reference = fs.readFileSync(path.join(base, 'reference-script.txt'));
 if (!decode(original).equals(reference)) throw Error('Game script changed after extraction. Reconcile before building.');
 const source = reference.toString('utf8');
@@ -106,7 +106,7 @@ for (let index = 0; index < lines.length; index++) {
     if (!/^d\d+$/.test(label)) scene = label;
   }
   if (!/^d2?\s/.test(lines[index])) continue;
-  if (preserveQuestions && (index < compatibility.starts[4] || index >= compatibility.end)) continue;
+  if (index < compatibility.starts[4] || index >= compatibility.end) continue;
   const translationKey = compatibility.duplicateKeys[index+1] ?? label;
   if (!translations[translationKey]) {
     // The existing Questions text is already shaped. Only change its ruby
@@ -150,7 +150,7 @@ for (const id of Object.keys(translations)) if (!used.has(id)) throw Error(`Unma
 const wrapDialogue = createDialogueWrapper(path.join(root, 'fonts'));
 const dialogueWraps = [];
 for (let index = 0; index < lines.length; index++) {
-  if (preserveQuestions && (index < compatibility.starts[4] || index >= compatibility.end)) continue;
+  if (index < compatibility.starts[4] || index >= compatibility.end) continue;
   const line = lines[index];
   if (!/^d2?\s/u.test(line) || !line.includes('{a:r:}')) continue;
   const wrapped = wrapDialogue(line);
@@ -209,27 +209,8 @@ function canonicalizeInherited(content) {
     return revised === text ? run : visualArabic(revised);
   });
 }
+// Global speaker aliases belong to the installed Questions translation.
 const speakerNameChanges = [];
-// A few shared pre-existing speaker labels conflict with the Questions arc's
-// own character cards and dialogue; the standard is the documented glossary.
-const speakerNames = {
-  name_ron:'رونوف',
-  name_go2:'الخدم الماعز',
-  name_kaw:'القبطان كاواباتا',
-  name_pro:'الأستاذ أوتسوكي',
-  name_wil:'ويلارد رايت',
-  name_bu3:'هاتشيجو توهيا',
-  name_eri:'فورودو إريكا',
-  name_dla:'ديلانور',
-  name_ger:'غيرترود'
-};
-for (const [alias, name] of (preserveQuestions ? [] : Object.entries(speakerNames))) {
-  const index=aliasLine(alias);
-  if (!/^stralias [^,]+,"\{f:5:[^{}]+\}"$/u.test(lines[index])) throw Error('Unexpected speaker alias '+alias);
-  const before=lines[index];
-  lines[index]='stralias '+alias+',"'+ '{f:5:'+visualArabic(name)+'}'+'"';
-  if(lines[index]!==before) speakerNameChanges.push({alias,line:index+1});
-}
 function wrapArabic(paragraph, width) {
   let row = '';
   const rows = [];
@@ -247,13 +228,13 @@ function wrapArabic(paragraph, width) {
 }
 for (const suffix of encyclopedia.reuse) {
   const alias = `chars_5_${suffix}`;
-  if (preserveQuestions) {
-    const earlier = lines[aliasLine(`chars_4_${suffix}`)];
-    setInterfaceAlias(alias, earlier.slice(earlier.indexOf('`') + 1).replace(/"+$/u, ''));
-  } else {
-    const earlier = lines[aliasLine(`chars_4_${suffix}`)];
-    setInterfaceAlias(alias, canonicalizeInherited(earlier.slice(earlier.indexOf('`') + 1).replace(/"+$/u, '')));
-  }
+  const earlier = lines[aliasLine(`chars_4_${suffix}`)];
+  let content = earlier.slice(earlier.indexOf('`') + 1).replace(/"+$/u, '');
+  // The known reference has a malformed interior quote. Sanitize only
+  // the copied Answers profile, never the original Questions definition.
+  if (compatibility.mode === 'reference' && suffix === '2_wal_1')
+    content = content.replace(/"/gu, '');
+  setInterfaceAlias(alias, content);
 }
 function renderCharacter(alias, [name, ...paragraphs]) {
   const japanese = lines[aliasLine(alias)].match(/\{p:4:([^{}]+)\}\)/u)?.[1];
@@ -384,23 +365,27 @@ const changedEncyclopediaAliases = new Set(changedEncyclopedia.map(({ alias }) =
 for (const alias of episode5Encyclopedia) {
   if (!changedEncyclopediaAliases.has(alias)) throw Error(`Missing Episode 5 encyclopedia translation: ${alias}`);
 }
-// These two pre-existing Questions aliases terminate their string literals early.
-const quoteRepairs = [
-  { alias: 'grim_3_1_1', quoteCount: 4, replacements: ['«', '»'] },
-  { alias: 'chars_4_2_wal_1', quoteCount: 3, replacements: [''] }
-];
-const compatibilityChanges = (preserveQuestions ? [] : quoteRepairs).map(({ alias, quoteCount, replacements }) => {
-  const index = aliasLine(alias);
-  const parts = lines[index].split('"');
-  if (parts.length !== quoteCount + 1) throw Error(`Unexpected quotation syntax in ${alias}`);
-  lines[index] = parts[0] + '"' + parts.slice(1, -1)
-    .map((part, i) => part + (replacements[i] ?? ''))
-    .join('') + '"' + parts.at(-1);
-  return { alias, line: index + 1 };
-});
+// No repair of pre-existing Questions text or aliases is performed.
+const compatibilityChanges = [];
+const preservedSharedArtwork = [];
+// References from an Episode 1-4 scene, including shared title cards,
+// must keep their original definition even if an Answers card is generated.
+const questionStory = sourceLines.slice(compatibility.starts[0], compatibility.starts[4]).join('\n');
+const questionTokens = new Set(questionStory.toLowerCase().match(/[a-z_][a-z0-9_]*/gu) ?? []);
+const normalizedQuestionStory = questionStory.replace(/\\+/gu,'/').toLowerCase();
+function sharedQuestionArtwork(alias, image) {
+  const imagePath = image.replace(/\\+/gu,'/').toLowerCase();
+  return /^(?:dai_\d+|hibun|text008)$/u.test(alias)
+    || questionTokens.has(alias.toLowerCase())
+    || normalizedQuestionStory.includes(imagePath);
+}
 for (const { alias, source: image } of assets) {
   if (!/^\w+$/.test(alias) || assetAliases.has(alias)) throw Error(`Invalid or duplicate artwork alias: ${alias}`);
   assetAliases.add(alias);
+  if (sharedQuestionArtwork(alias, image)) {
+    preservedSharedArtwork.push({ alias, source: image });
+    continue;
+  }
   const oldPath = image.replaceAll('/', '\\');
   const newPath = artworkDirectory.replaceAll('/', '\\') + '\\' + alias + '.png';
   const oldBytes = fs.readFileSync(path.join(root, image));
@@ -415,9 +400,14 @@ for (const { alias, source: image } of assets) {
   lines[index] = lines[index].replace(oldPath, newPath);
   changedAssets.push({ alias, line: index + 1, from: oldPath, to: newPath });
 }
-if (preserveQuestions) {
+{
   for (let i = compatibility.starts[0]; i < compatibility.starts[4]; i++)
     if (lines[i] !== sourceLines[i]) throw Error('Questions Arc changed at line '+(i+1));
+  for (const { alias, line } of changedEncyclopedia) {
+    if (!/^(?:r_tips|tips|chars|save|grim|scenario)_[5-8]_/u.test(alias))
+      throw Error('Non-Answers encyclopedia alias changed: '+alias);
+    if (questionTokens.has(alias.toLowerCase())) throw Error('Questions Arc uses Answers definition: '+alias);
+  }
   const allowed = new Set([...changedAssets,...changedEncyclopedia].map(x=>x.line-1));
   for (let i=0;i<lines.length;i++)
     if ((i<compatibility.starts[4] || i>=compatibility.end) && lines[i]!==sourceLines[i] && !allowed.has(i))
@@ -464,6 +454,8 @@ const report = {
   rubyDirectionFixes,
   dialogueWraps,
   translatedArtwork: changedAssets.length,
+  preservedSharedArtwork,
+  questionsStoryVerified: true,
   unchangedOtherLines: lines.length - changedLines.size,
   roundTripVerified: true,
   encyclopedia: changedEncyclopedia,
