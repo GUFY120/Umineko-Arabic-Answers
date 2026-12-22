@@ -66,7 +66,7 @@ namespace UminekoArabicLauncher {
 
             var actions=new TableLayoutPanel { Dock=DockStyle.Fill, ColumnCount=4, RowCount=1, Margin=new Padding(0,0,0,8) };
             actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,21));actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,25));actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,25));actions.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,29));
-            play=MakeButton("تشغيل اللعبة",white,card); restore=MakeButton("استعادة أرك الأسئلة",white,card); check=MakeButton("فحص التوافق",white,card); install=MakeButton("تثبيت التعريب",field,gold);
+            play=MakeButton("تشغيل اللعبة",white,card); restore=MakeButton("إزالة تعريب الأجوبة",white,card); check=MakeButton("فحص التوافق",white,card); install=MakeButton("تثبيت التعريب",field,gold);
             play.Click+=delegate{LaunchGame();}; restore.Click+=delegate{BeginJob("restore");};check.Click+=delegate{BeginJob("check");};install.Click+=delegate{BeginJob("install");};
             actions.Controls.Add(play,0,0);actions.Controls.Add(restore,1,0);actions.Controls.Add(check,2,0);actions.Controls.Add(install,3,0);layout.Controls.Add(actions,0,2);
 
@@ -88,7 +88,7 @@ namespace UminekoArabicLauncher {
             var node=MakeButton("تنزيل Node.js",white,card);node.Click+=delegate{OpenUrl("https://nodejs.org/");};
             var github=MakeButton("GitHub",white,card);github.Click+=delegate{OpenUrl("https://github.com/GUFY120/Umineko-Arabic-Answers");};
             footer.Controls.Add(copy,0,0);footer.Controls.Add(node,1,0);footer.Controls.Add(github,2,0);
-            footer.Controls.Add(RtLabel("يحفظ أرك الأسئلة وملفات الحفظ عند التثبيت",muted,false),3,0);layout.Controls.Add(footer,0,6);
+            footer.Controls.Add(RtLabel("الحلقات 5–8 فقط · لا يحذف محفوظاتك",muted,false),3,0);layout.Controls.Add(footer,0,6);
             FormClosing+=delegate(object sender,FormClosingEventArgs e){if(busy){e.Cancel=true;Warn("انتظر حتى ينتهي المثبّت قبل إغلاق النافذة.");}};
             var auto=FindGameFolder(package); if(auto!=null)location.Text=auto;SetReady();
         }
@@ -122,18 +122,18 @@ namespace UminekoArabicLauncher {
         private bool Confirm(string msg) {return MessageBox.Show(this,msg,"تأكيد العملية",MessageBoxButtons.YesNo,MessageBoxIcon.Question,MessageBoxDefaultButton.Button2,MessageBoxOptions.RtlReading|MessageBoxOptions.RightAlign)==DialogResult.Yes;}
         private static string Literal(string s) {return "'"+s.Replace("'","''")+"'";}
         private static string BuildPayload(string installer,string folder,string job) {
-            return "$ProgressPreference='SilentlyContinue'; [Console]::OutputEncoding = [System.Text.Encoding]::UTF8; $OutputEncoding=[Console]::OutputEncoding; & "+Literal(installer)+" -GameDirectory "+Literal(folder)+" -Action "+(job=="restore"?"Restore":"Install")+(job=="check"?" -CheckOnly":"")+"; exit $LASTEXITCODE";
+            return "$ProgressPreference='SilentlyContinue'; [Console]::OutputEncoding = [System.Text.Encoding]::UTF8; $OutputEncoding=[Console]::OutputEncoding; & "+Literal(installer)+" -GameDirectory "+Literal(folder)+" -Action "+(job=="restore"?"Remove":"Install")+(job=="check"?" -CheckOnly":"")+"; exit $LASTEXITCODE";
         }
         private void BeginJob(string job) {
             if(busy||!ValidGame(location.Text.Trim().Trim('"')))return;
-            if(job=="install"&&!Confirm("سيجري فحص التوافق ثم تثبيت تعريب الحلقات 5–8. يحفظ المثبّت تعريب أرك الأسئلة الأصلي قبل الاستبدال. هل تريد المتابعة؟"))return;
-            if(job=="restore"&&!Confirm("هل تريد استعادة نسخة أرك الأسئلة الأصلية المحفوظة وإزالة تفعيل تعريب أرك الأجوبة؟ لن تُحذف ملفات الحفظ."))return;
+            if(job=="install"&&!Confirm("سيجري تثبيت تعريب الحلقات 5–8 فقط، مع التحقق من بقاء حوارات الحلقات 1–4 دون تغيير. هل تريد المتابعة؟"))return;
+            if(job=="restore"&&!Confirm("هل تريد إزالة تعريب أرك الأجوبة (الحلقات 5–8) فقط؟ سيبقى تعريب أرك الأسئلة الذي كان لديك قبل التثبيت، ولن تُحذف ملفات الحفظ."))return;
             string target=SelectedFolder();
             StartJob(job,target);
         }
         private void StartJob(string job,string target) {
             busy=true; activeJob=job; sawSuccess=sawAlready=sawRestore=sawNoRestore=sawCheck=false;lastResult="";completeLog.Clear();log.Clear();
-            SetReady(); feedback.Text="العملية جارية، لا تغلق النافذة أو تشغّل اللعبة.";feedback.ForeColor=gold;stage.Text=job=="restore"?"استعادة النسخة الأصلية…":job=="check"?"فحص التوافق…":"بدء فحص التوافق…";
+            SetReady(); feedback.Text="العملية جارية، لا تغلق النافذة أو تشغّل اللعبة.";feedback.ForeColor=gold;stage.Text=job=="restore"?"إزالة تعريب أرك الأجوبة…":job=="check"?"فحص التوافق…":"بدء فحص التوافق…";
             progress.Style=ProgressBarStyle.Marquee;progress.MarqueeAnimationSpeed=35;
             try {
                 var ps=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Windows),"System32","WindowsPowerShell","v1.0","powershell.exe");
@@ -159,7 +159,7 @@ namespace UminekoArabicLauncher {
             if(line.StartsWith("Building and verifying"))stage.Text="بناء الحلقات الأربع والتحقق منها…";
             if(line.StartsWith("SUCCESS: Episodes 5-8 installed."))sawSuccess=true;
             if(line.StartsWith("This version is already installed and verified."))sawAlready=true;
-            if(line.StartsWith("Questions Arc restored."))sawRestore=true;
+            if(line.StartsWith("SUCCESS: Answers Arc removed.")||line.StartsWith("Questions Arc restored."))sawRestore=true;
             if(line.StartsWith("No recognized Answers Arc installation"))sawNoRestore=true;
             if(line.StartsWith("Compatibility check passed."))sawCheck=true;
             if(line.StartsWith("INSTALLATION STOPPED:"))lastResult=line.Substring("INSTALLATION STOPPED:".Length).Trim();
@@ -181,7 +181,7 @@ namespace UminekoArabicLauncher {
             if(!ok){feedback.Text=Failure(lastResult);return;}
             if(job=="check"){verifiedPath=target;feedback.Text="فحص التوافق ناجح. لم تتغير ملفات اللعبة.";}
             else if(job=="install"){feedback.Text=sawAlready?"هذه النسخة مثبتة بالفعل وتم التحقق منها.":"اكتمل تثبيت الحلقات 5–8 بنجاح. يمكنك تشغيل اللعبة.";verifiedPath=target;}
-            else{feedback.Text=sawRestore?"تمت استعادة أرك الأسئلة الأصلي.":"لا يوجد تثبيت معروف لاستعادته؛ لم تتغير الملفات.";verifiedPath="";}
+            else{feedback.Text=sawRestore?"تمت إزالة تعريب الأجوبة فقط. بقي تعريب الأسئلة محفوظاً.":"تعريب الأجوبة غير مثبّت أو غير معروف؛ لم تتغير الملفات.";verifiedPath="";}
         }
         private void LaunchGame() {
             if(busy||!ValidGame(location.Text.Trim().Trim('"')))return;
@@ -191,7 +191,7 @@ namespace UminekoArabicLauncher {
         internal void SelfTest() {
             if(!File.Exists(engine))throw new Exception("Installer missing");
             if(!BuildPayload(@"C:\Test's\Install.ps1",@"C:\Game's Folder","check").Contains("'C:\\Game''s Folder' -Action Install -CheckOnly"))throw new Exception("Unsafe payload escaping");
-            if(!BuildPayload(engine,package,"restore").EndsWith("-Action Restore; exit $LASTEXITCODE"))throw new Exception("Restore arguments");
+            if(!BuildPayload(engine,package,"restore").EndsWith("-Action Remove; exit $LASTEXITCODE"))throw new Exception("Restore arguments");
             if(!BuildPayload(engine,package,"install").EndsWith("-Action Install; exit $LASTEXITCODE"))throw new Exception("Install arguments");
             if(ValidGame(package))throw new Exception("Installer folder incorrectly detected as game");
             var detected=FindGameFolder(package);
@@ -201,8 +201,8 @@ namespace UminekoArabicLauncher {
             if(!feedback.Text.Contains("ناجح"))throw new Exception("Check status");
             AppendLine("SUCCESS: Episodes 5-8 installed. Questions Arc and save files retained.");FinishJob(0,"install",package);
             if(!feedback.Text.Contains("بنجاح"))throw new Exception("Install status");
-            AppendLine("Questions Arc restored. Save files and all original assets are unchanged.");FinishJob(0,"restore",package);
-            if(!feedback.Text.Contains("استعادة"))throw new Exception("Restore status");
+            AppendLine("SUCCESS: Answers Arc removed. Original pre-install script verified; save files and all original assets are unchanged.");FinishJob(0,"restore",package);
+            if(!feedback.Text.Contains("إزالة"))throw new Exception("Restore status");
             AppendLine("INSTALLATION STOPPED: Node.js 18 or later is required.");FinishJob(1,"install",package);
             if(!feedback.Text.Contains("Node.js"))throw new Exception("Failure status");
             Console.WriteLine("PASS: UI layout, detection, command quoting, success, restore, failure.");
